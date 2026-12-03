@@ -58,7 +58,7 @@ Urutan disesuaikan musim: akhir tahun, musim hujan, dan kick-off Januari.
 | W45 · 3–6 Nov | ✅ Annual Kick-off Januari: Format & Rundown | ✅ Games Team Building Indoor yang Nggak Cringe | annual-meeting-organizer, team-building |
 | W46 · 10–13 Nov | ✅ Villa untuk Gathering Kantor: Checklist Sebelum DP (tayang 23 Nov) | ✅ Family Day Perusahaan: Konsep & Rundown (tayang 26 Nov) | villa-gathering, employee-gathering |
 | W47 · 17–20 Nov | Outbound Perusahaan: Checklist Keamanan & Asuransi | Glamping untuk Corporate: Kapan Cocok, Kapan Tidak | outbound-perusahaan, glamping-corporate |
-| W48 · 24–27 Nov | Leadership Retreat: Format Sesi yang Dipakai Setelah Pulang | Outing Kantor Ramah Muslim: Ibadah, Halal, Ruang Sholat | leadership-retreat, outing-kantor |
+| W48 · 24–27 Nov | ✅ Leadership Retreat: Format Sesi yang Dipakai Setelah Pulang (tayang 7 Des) | ✅ Outing Kantor Ramah Muslim: Ibadah, Halal, Ruang Sholat (tayang 10 Des) | leadership-retreat, outing-kantor |
 | W49 · 1–4 Des | Team Building untuk Tim Hybrid/Remote | Rombongan Jakarta–Bandung: Bus, Elf, atau Kereta? | team-building, corporate-outing |
 | W50 · 8–11 Des | Dokumentasi Event Kantor untuk Employer Branding | Awarding Night Karyawan: Ide Kategori & Alur Acara | services (cross-sell 7summits Project), corporate-gathering |
 

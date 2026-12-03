@@ -1201,30 +1201,32 @@ const INSIGHTS: Record<string, Insight> = {
     title: "Cara Pilih Venue Corporate Gathering Bandung — 8 Faktor yang Sering Diabaikan",
     seoTitle: "Cara Pilih Venue Corporate Gathering di Bandung",
     excerpt:
-      "Venue yang salah bisa ruin event yang planning-nya sempurna. 8 faktor evaluasi yang HR & GA sering abaikan saat pilih venue gathering Bandung.",
+      "Venue yang salah bisa merusak event yang planning-nya sempurna. 8 faktor evaluasi yang sering diabaikan HR & GA, cara site visit yang efektif, dan FAQ memilih venue gathering di Bandung.",
     metaDescription:
       "8 faktor memilih venue corporate gathering di Bandung yang sering terlewat: kapasitas real, akustik, akses, plan B, dan fleksibilitas F&B.",
     category: "Venue Guide",
     tldr: [
-      "Kapasitas tertulis di brosur venue selalu lebih besar dari kapasitas realnya untuk setup corporate (dengan stage, AV, catering island). Minta floor plan.",
+      "Kapasitas di brosur venue biasanya dihitung untuk setup paling padat. Untuk setup corporate (stage, AV, catering island) kapasitas realnya lebih kecil — minta floor plan.",
       "Akustik buruk adalah deal-breaker untuk sesi formal — tapi sering baru ketahuan di hari H. Kunjungi venue saat event lain berlangsung untuk test.",
       "F&B flexibility (bawa catering sendiri vs harus pakai venue) bisa ngaruh signifikan ke budget. Tanyakan dulu sebelum site visit.",
+      "Site visit paling berguna kalau dilakukan di jam yang sama dengan acara Anda, membawa daftar pertanyaan, dan mengecek akses bus — terutama untuk venue di Lembang dan dataran tinggi.",
     ],
     heroImage: IMAGES.packageAnnualGathering,
     publishDate: "2026-05-08",
-    readTimeMin: 8,
+    updatedDate: "2026-12-12",
+    readTimeMin: 10,
     author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
     sections: [
       {
         paragraphs: [
-          "Venue adalah keputusan yang paling irreversible dalam planning corporate event — begitu deposit terkunci 3 bulan sebelum event, sangat susah pivot. Tapi banyak HR dan GA terburu-buru lock venue hanya berdasarkan foto Instagram atau rekomendasi rekan kerja tanpa site visit yang proper.",
+          "Venue adalah keputusan yang paling sulit diubah dalam planning corporate event — begitu DP masuk dan tanggal terkunci, pindah venue hampir selalu berarti kehilangan uang dan waktu. Tapi banyak HR dan GA terburu-buru lock venue hanya berdasarkan foto Instagram atau rekomendasi rekan kerja tanpa site visit yang proper.",
           "8 faktor ini adalah yang paling sering terlewat dalam evaluasi — dan paling sering jadi masalah di hari H.",
         ],
       },
       {
         heading: "1. Kapasitas real, bukan kapasitas di brosur",
         paragraphs: [
-          "Brosur venue sering tulis '300 pax standing'. Tapi untuk setup corporate (theater style dengan stage, AV rack, catering island, registrasi counter) kapasitas real bisa turun 30-40%. Venue 300 pax standing = 180-220 pax theater style corporate.",
+          "Brosur venue sering menulis kapasitas untuk posisi berdiri. Tapi untuk setup corporate (theater style dengan stage, AV rack, catering island, meja registrasi) kapasitas realnya bisa turun cukup jauh, karena semua elemen itu memakan ruang.",
           "Selalu minta floor plan + tanyakan setup apa yang pernah dilakukan untuk event corporate terakhir mereka.",
         ],
       },
@@ -1238,14 +1240,14 @@ const INSIGHTS: Record<string, Insight> = {
       {
         heading: "3. Akses loading untuk vendor AV dan catering",
         paragraphs: [
-          "Vendor AV membawa equipment besar (speaker, LED panel, truss). Catering membawa puluhan box dan peralatan. Kalau loading area sempit atau lift kecil, waktu setup bisa molor 2-4 jam.",
+          "Vendor AV membawa equipment besar (speaker, LED panel, truss). Catering membawa puluhan box dan peralatan. Kalau loading area sempit atau lift kecil, waktu setup bisa molor berjam-jam.",
           "Cek: lebar pintu loading, kapasitas lift barang, dan parking untuk kendaraan vendor.",
         ],
       },
       {
         heading: "4. F&B policy — exclusive atau flexible?",
         paragraphs: [
-          "Venue exclusive F&B artinya Anda wajib pakai catering mereka (tidak bisa bawa dari luar). Ini tidak selalu buruk — tapi harga F&B venue sering 30-50% lebih mahal dari catering eksternal dengan kualitas setara.",
+          "Venue exclusive F&B artinya Anda wajib pakai catering mereka (tidak bisa bawa dari luar). Ini tidak selalu buruk — tapi harga F&B venue bisa jauh lebih mahal dibanding catering eksternal dengan kualitas setara.",
           "Tanyakan dulu: apakah boleh bawa catering sendiri? Kalau ya, ada corkage fee? Berapa? Hitung total cost comparison sebelum commit.",
         ],
       },
@@ -1263,21 +1265,67 @@ const INSIGHTS: Record<string, Insight> = {
         heading: "6. Sinyal dan konektivitas internet",
         paragraphs: [
           "Untuk event dengan hybrid component, live streaming, atau heavy documentation — test sinyal di dalam ruangan, bukan di luar. Gedung dengan dinding tebal atau basement sering mati sinyal.",
-          "Minta dedicated WiFi SSID + password untuk event Anda (bukan shared guest WiFi). Bandwidth shared bisa crash saat 200 peserta connect bersamaan.",
+          "Minta dedicated WiFi SSID + password untuk event Anda (bukan shared guest WiFi). Bandwidth shared bisa tumbang saat ratusan peserta connect bersamaan.",
         ],
       },
       {
         heading: "7. Waktu setup dan breakdown yang diizinkan",
         paragraphs: [
-          "Setup AV + catering butuh 4-6 jam sebelum event. Breakdown butuh 2-3 jam. Tanyakan: mulai jam berapa vendor boleh masuk? Sampai jam berapa harus keluar? Ada overtime charge kalau melebihi waktu?",
+          "Setup AV dan catering butuh beberapa jam sebelum acara, begitu juga breakdown setelahnya. Tanyakan: mulai jam berapa vendor boleh masuk? Sampai jam berapa harus keluar? Ada overtime charge kalau melebihi waktu?",
           "Venue yang tight dengan waktu setup sering bikin event mulai terlambat atau tanpa sound check proper.",
         ],
       },
       {
         heading: "8. Track record corporate event, bukan wedding",
         paragraphs: [
-          "Venue yang populer untuk wedding punya sensibility yang berbeda dari corporate event — dekorasi, lighting default, F&B presentation, dan service style. Tanyakan berapa persen event mereka adalah corporate vs wedding/personal.",
-          "Venue dengan 80% wedding bisa deliver corporate gathering dengan baik — tapi perlu brief yang lebih intensif untuk ensure corporate vibe yang proper.",
+          "Venue yang populer untuk wedding punya sensibility yang berbeda dari corporate event — dekorasi, lighting default, F&B presentation, dan service style. Tanyakan event corporate apa saja yang pernah mereka tangani, dan minta contoh setup-nya.",
+          "Venue yang lebih sering menangani wedding tetap bisa deliver corporate gathering dengan baik — tapi perlu brief yang lebih intensif supaya suasananya pas untuk acara kantor.",
+        ],
+      },
+      {
+        heading: "Cara melakukan site visit yang efektif",
+        paragraphs: [
+          "Delapan faktor di atas baru benar-benar teruji saat site visit. Supaya kunjungan tidak berakhir jadi tur foto, lakukan langkah berikut:",
+        ],
+        numbered: [
+          "Datang di hari dan jam yang mirip dengan acara Anda. Lalu lintas, cahaya, dan keramaian venue di Sabtu pagi bisa sangat berbeda dengan Selasa siang.",
+          "Bawa floor plan dan simulasikan alur peserta: turun dari bus, registrasi, ruang utama, toilet, area makan, mushola, sampai titik kumpul.",
+          "Ajak perwakilan vendor AV atau EO, supaya pertanyaan teknis (daya listrik, titik rigging, loading) langsung terjawab.",
+          "Foto dan catat kondisi yang tidak tampak di brosur: tangga tanpa ramp, toilet yang sedikit, area parkir yang sempit.",
+          "Minta semua janji lisan dikonfirmasi tertulis setelah kunjungan — backup space, jam setup, dan aturan F&B.",
+        ],
+      },
+      {
+        heading: "Catatan khusus venue di Lembang & dataran tinggi",
+        paragraphs: [
+          "Banyak venue gathering favorit ada di Lembang dan kawasan dataran tinggi Bandung. Suasananya juara, tapi ada beberapa hal yang perlu dicek ekstra:",
+        ],
+        bullets: [
+          "Akses bus besar: sebagian jalan menuju villa atau resort sempit dan menanjak. Pastikan bus bisa masuk sampai venue, atau siapkan kendaraan shuttle dari titik drop.",
+          "Lalu lintas akhir pekan dan musim liburan: jalur menuju Lembang sering padat. Hitung waktu tempuh dengan jujur dan beri buffer di rundown.",
+          "Suhu malam yang dingin: informasikan ke peserta untuk membawa jaket, dan pastikan area acara malam punya penutup atau ruang indoor.",
+          "Hujan dan kabut di sore hari, terutama di musim hujan: backup indoor bukan opsional.",
+          "Sinyal di beberapa titik dataran tinggi bisa lemah — cek kalau acara Anda butuh live streaming atau presentasi online.",
+        ],
+      },
+      {
+        heading: "Yang wajib tertulis di kontrak venue",
+        paragraphs: [],
+        bullets: [
+          "Tanggal, jam akses vendor untuk setup, jam acara, dan batas waktu breakdown.",
+          "Ruang yang disewa, termasuk designated backup space.",
+          "Aturan F&B: wajib catering venue atau boleh dari luar, serta biaya tambahan jika ada.",
+          "Rincian biaya per item, jadwal pembayaran, dan biaya overtime.",
+          "Klausul pembatalan, reschedule, dan force majeure.",
+        ],
+      },
+      {
+        heading: "FAQ memilih venue corporate gathering di Bandung",
+        paragraphs: [
+          "Hotel ballroom atau villa, mana yang lebih cocok? Hotel ballroom unggul untuk acara formal dengan panggung, AV, dan peserta banyak. Villa unggul untuk suasana akrab dan grup yang lebih kecil. Untuk villa, kami punya checklist terpisah sebelum membayar DP.",
+          "Perlu site visit sendiri kalau sudah pakai EO? Sangat disarankan, minimal sekali bersama EO. Anda yang paling tahu kebutuhan peserta — misalnya peserta lansia, kebutuhan ibadah, atau kebiasaan tim.",
+          "Kapan sebaiknya mulai mencari venue? Secepat mungkin setelah tanggal dan jumlah peserta kira-kira jelas, terutama untuk akhir pekan, Desember, dan musim liburan ketika venue populer cepat penuh.",
+          "Boleh pakai satu venue untuk meeting dan aktivitas outdoor? Boleh, dan sering lebih efisien. Pastikan ruang meeting dan area outdoor berdekatan supaya transisi antar-sesi tidak memakan waktu.",
         ],
       },
     ],
@@ -1286,19 +1334,19 @@ const INSIGHTS: Record<string, Insight> = {
       { href: "/villa-gathering-bandung", label: "Villa Gathering Bandung", description: "Villa private Lembang & Bandung — venue gathering eksklusif dengan kapasitas fleksibel." },
       { href: "/venue-gathering-bandung", label: "Venue Gathering Bandung", description: "Direktori venue gathering Bandung — hotel ballroom, villa cluster, resort premium." },
     ],
-    relatedSlugs: ["bandung-outing-tier-system", "outing-lembang-vs-ciwidey", "indoor-vs-outdoor-corporate-outing"],
+    relatedSlugs: ["checklist-villa-gathering-kantor", "outing-lembang-vs-ciwidey", "indoor-vs-outdoor-corporate-outing"],
     howTo: {
       name: "Cara Memilih Venue Corporate Gathering Bandung",
       description: "8 faktor evaluasi venue yang sering diabaikan saat memilih venue gathering perusahaan di Bandung",
       steps: [
-        { name: "Cek kapasitas real, bukan kapasitas di brosur", text: "Minta floor plan venue dan tanyakan setup event corporate terakhir. Kapasitas tertulis di brosur biasanya 30-40% lebih besar dari kapasitas real untuk setup corporate dengan stage, AV, dan catering island." },
+        { name: "Cek kapasitas real, bukan kapasitas di brosur", text: "Minta floor plan venue dan tanyakan setup event corporate terakhir. Kapasitas di brosur biasanya lebih besar dari kapasitas real untuk setup corporate dengan stage, AV, dan catering island." },
         { name: "Test akustik ruangan sebelum booking", text: "Kunjungi venue saat event lain berlangsung untuk test akustik. Plafon rendah, dinding keras, dan layout L-shape adalah resep akustik buruk yang baru ketahuan di hari H." },
-        { name: "Periksa akses loading AV dan katering", text: "Cek lebar pintu loading, kapasitas lift barang, dan parkir kendaraan vendor. Akses loading yang sempit bisa membuat setup molor 2-4 jam." },
-        { name: "Klarifikasi kebijakan F&B", text: "Tanyakan apakah boleh bawa katering sendiri atau harus pakai venue (exclusive F&B). Hitung perbandingan biaya total sebelum commit — harga F&B venue sering 30-50% lebih mahal." },
+        { name: "Periksa akses loading AV dan katering", text: "Cek lebar pintu loading, kapasitas lift barang, dan parkir kendaraan vendor. Akses loading yang sempit bisa membuat setup molor berjam-jam." },
+        { name: "Klarifikasi kebijakan F&B", text: "Tanyakan apakah boleh bawa katering sendiri atau harus pakai venue (exclusive F&B). Hitung perbandingan biaya total sebelum commit — harga F&B venue bisa jauh lebih mahal." },
         { name: "Konfirmasi backup space untuk contingency", text: "Pastikan ada designated indoor backup space dengan kapasitas cukup, dikonfirmasi secara tertulis di kontrak. 'Bisa diatur nanti kalau hujan' bukan jawaban yang acceptable." },
-        { name: "Test sinyal dan bandwidth internet", text: "Test sinyal di dalam ruangan (bukan di luar), terutama untuk event hybrid. Minta dedicated WiFi SSID — bukan shared guest WiFi yang bisa crash saat 200 peserta connect bersamaan." },
-        { name: "Verifikasi waktu setup dan breakdown yang diizinkan", text: "Tanyakan jam berapa vendor boleh masuk untuk setup dan sampai jam berapa harus selesai breakdown. Setup AV butuh 4-6 jam sebelum event." },
-        { name: "Periksa track record event corporate mereka", text: "Tanyakan berapa persen event di venue ini adalah corporate vs wedding/personal. Venue yang dominan wedding butuh brief lebih intensif untuk deliver corporate vibe yang proper." },
+        { name: "Test sinyal dan bandwidth internet", text: "Test sinyal di dalam ruangan (bukan di luar), terutama untuk event hybrid. Minta dedicated WiFi SSID — bukan shared guest WiFi yang bisa tumbang saat ratusan peserta connect bersamaan." },
+        { name: "Verifikasi waktu setup dan breakdown yang diizinkan", text: "Tanyakan jam berapa vendor boleh masuk untuk setup dan sampai jam berapa harus selesai breakdown. Setup AV butuh beberapa jam sebelum acara." },
+        { name: "Periksa track record event corporate mereka", text: "Tanyakan event corporate apa saja yang pernah ditangani venue ini. Venue yang dominan wedding butuh brief lebih intensif untuk deliver corporate vibe yang proper." },
       ],
     },
   },
@@ -2863,6 +2911,521 @@ const INSIGHTS: Record<string, Insight> = {
     relatedSlugs: ["outing-kantor-hari-kerja-atau-akhir-pekan", "games-team-building-indoor", "peserta-outing-tidak-kuat-aktivitas-fisik"],
   },
 
+  "leadership-retreat-format-sesi": {
+    slug: "leadership-retreat-format-sesi",
+    title: "Leadership Retreat: Format Sesi yang Dipakai Setelah Pulang",
+    seoTitle: "Leadership Retreat: Format Sesi yang Berdampak",
+    excerpt: "Leadership retreat sering terasa produktif di hari H, lalu hilang begitu semua kembali ke kantor. Ini format sesi yang hasilnya benar-benar terbawa pulang — plus cara menjaga follow-up 30 hari setelahnya.",
+    metaDescription: "Format sesi leadership retreat yang hasilnya dipakai setelah pulang: persiapan pra-retreat, struktur sesi, aturan keputusan, dan follow-up 30 hari.",
+    category: "Executive Events",
+    tldr: [
+      "Leadership retreat gagal bukan karena diskusinya jelek, tapi karena tidak ada yang menerjemahkan hasilnya jadi keputusan, pemilik, dan tenggat.",
+      "Kerjakan pra-retreat: kirim 3–5 pertanyaan ke peserta seminggu sebelumnya supaya hari pertama langsung masuk ke inti, bukan pemanasan.",
+      "Setiap sesi kerja harus ditutup dengan 'decision log': apa yang diputuskan, siapa pemiliknya, kapan dicek lagi.",
+      "Jadwalkan check-in 30 hari sebelum retreat berakhir — kalau tidak masuk kalender saat itu, biasanya tidak akan terjadi."
+    ],
+    heroImage: IMAGES.packageExecutiveOffsite,
+    publishDate: "2026-12-07",
+    readTimeMin: 6,
+    author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
+    sections: [
+      {
+        "paragraphs": [
+          "Leadership retreat yang bagus terasa luar biasa di hari H: diskusi jujur, ide segar, suasana Lembang yang dingin bikin kepala lebih jernih. Masalahnya muncul dua minggu kemudian — ketika semua orang kembali ke rapat rutin dan hasil retreat tinggal foto di grup WhatsApp.",
+          "Artikel ini membahas format sesi leadership retreat yang dirancang supaya hasilnya dipakai setelah pulang. Bukan soal venue atau budget (itu sudah kami bahas di panduan executive offsite), tapi soal isi: bagaimana menyusun sesi, menutupnya, dan menjaganya tetap hidup."
+        ]
+      },
+      {
+        "heading": "Kenapa hasil retreat sering hilang",
+        "paragraphs": [
+          "Dari pengalaman tim kami mendampingi sesi leadership, polanya hampir selalu sama:"
+        ],
+        "bullets": [
+          "Agenda terlalu padat, sehingga tidak ada waktu untuk benar-benar memutuskan sesuatu.",
+          "Diskusi berakhir dengan 'nanti kita follow-up' tanpa nama dan tanggal.",
+          "Tidak ada satu orang yang memegang catatan keputusan.",
+          "Peserta pulang dengan pemahaman yang berbeda-beda tentang apa yang disepakati.",
+          "Tidak ada momen terjadwal untuk mengecek progres."
+        ]
+      },
+      {
+        "heading": "1. Pra-retreat: datang dengan pikiran yang sudah dipanaskan",
+        "paragraphs": [
+          "Seminggu sebelum berangkat, kirim 3–5 pertanyaan reflektif ke setiap peserta. Contohnya: 'Satu keputusan yang selama ini kita tunda dan harus dibereskan tahun depan?' atau 'Apa yang paling menghambat tim Anda bergerak cepat?'",
+          "Kumpulkan jawabannya, kelompokkan jadi tema, dan bawa ke sesi pembuka. Hasilnya: hari pertama tidak habis untuk pemanasan, dan peserta yang biasanya pendiam punya jalur untuk menyampaikan pendapat."
+        ]
+      },
+      {
+        "heading": "2. Struktur sesi yang kami rekomendasikan",
+        "paragraphs": [
+          "Untuk retreat 2 hari 1 malam, alur berikut biasanya bekerja dengan baik. Silakan sesuaikan dengan tujuan tim Anda:"
+        ],
+        "numbered": [
+          "Pembuka — CEO atau pimpinan menyampaikan konteks: kenapa kita di sini dan keputusan apa yang harus pulang bersama kita.",
+          "Cermin — paparan tema dari jawaban pra-retreat. Tidak ada presentasi panjang, cukup tema dan kutipan anonim.",
+          "Sesi kerja per tema — kelompok kecil membahas satu tema, lalu mempresentasikan rekomendasi singkat ke forum.",
+          "Aktivitas di luar ruangan — memberi jeda dari meja rapat dan membuka percakapan informal yang sering lebih jujur.",
+          "Malam reflektif — obrolan santai di api unggun atau makan malam tanpa agenda formal.",
+          "Sesi keputusan — forum memilih dan mengunci keputusan dari rekomendasi kemarin.",
+          "Penutup — setiap peserta menyebutkan satu komitmen pribadi di depan forum."
+        ]
+      },
+      {
+        "heading": "3. Format sesi yang hasilnya 'terbawa pulang'",
+        "paragraphs": [
+          "Beberapa format diskusi lebih mudah diterjemahkan jadi tindakan dibanding yang lain:"
+        ],
+        "bullets": [
+          "Start–Stop–Continue: setiap tim menyebutkan apa yang mulai dilakukan, dihentikan, dan dilanjutkan. Sederhana, konkret, dan mudah dicek bulan depan.",
+          "Pre-mortem: bayangkan target tahun depan gagal, lalu daftar penyebabnya. Lebih aman secara psikologis dibanding menunjuk masalah yang sedang terjadi.",
+          "Satu halaman per prioritas: setiap prioritas ditulis di satu halaman — tujuan, ukuran keberhasilan, pemilik, risiko. Kalau tidak muat satu halaman, belum cukup jelas.",
+          "Silent brainstorming: peserta menulis ide di kertas dulu sebelum diskusi, supaya suara paling keras tidak otomatis menang."
+        ]
+      },
+      {
+        "heading": "4. Decision log: kebiasaan kecil yang paling berdampak",
+        "paragraphs": [
+          "Tunjuk satu orang sebagai pencatat keputusan — idealnya bukan peserta inti, misalnya chief of staff atau fasilitator. Di akhir setiap sesi kerja, pencatat membacakan ulang tiga hal: apa yang diputuskan, siapa pemiliknya, dan kapan dicek lagi.",
+          "Butuh dua menit per sesi, tapi efeknya besar: semua orang mendengar versi yang sama, dan tidak ada ruang untuk 'oh, saya kira maksudnya bukan begitu' minggu depannya."
+        ],
+        "callout": { "label": "Aturan praktis", "text": "Tidak ada keputusan tanpa nama pemilik dan tanggal. Kalau belum bisa diputuskan, catat sebagai 'pertanyaan terbuka' lengkap dengan siapa yang harus membawa jawabannya." }
+      },
+      {
+        "heading": "5. Peran fasilitator",
+        "paragraphs": [
+          "Saat CEO sekaligus memimpin diskusi, peserta cenderung menunggu arah dari atas. Fasilitator — internal yang netral atau eksternal — membebaskan pimpinan untuk ikut berpikir, bukan sekadar mengatur jalannya rapat.",
+          "Fasilitator yang baik menjaga waktu, memastikan semua suara masuk, dan berani menghentikan diskusi yang berputar-putar untuk memaksa keputusan."
+        ]
+      },
+      {
+        "heading": "6. Follow-up 30 hari setelah retreat",
+        "paragraphs": [
+          "Bagian ini yang paling sering dilewatkan, padahal paling menentukan:"
+        ],
+        "numbered": [
+          "H+1 sampai H+3 — decision log dirapikan dan dikirim ke semua peserta.",
+          "Minggu pertama — setiap pemilik keputusan menyampaikan hasil retreat ke timnya masing-masing.",
+          "H+30 — check-in 60–90 menit: progres tiap keputusan, hambatan, dan apa yang perlu diubah.",
+          "Kuartal berikutnya — tinjau ulang apakah prioritas retreat masih relevan."
+        ]
+      },
+      {
+        "paragraphs": [
+          "Kuncinya: undangan check-in H+30 dikirim sebelum retreat berakhir. Saat semua orang masih di ruangan yang sama, menyepakati tanggal jauh lebih mudah."
+        ]
+      },
+      {
+        "heading": "Checklist singkat sebelum berangkat",
+        "paragraphs": [],
+        "bullets": [
+          "Tujuan retreat ditulis dalam satu kalimat dan disepakati pimpinan.",
+          "Pertanyaan pra-retreat sudah dikirim dan jawabannya dirangkum.",
+          "Ada fasilitator dan pencatat keputusan yang jelas.",
+          "Agenda menyisakan waktu kosong — jangan diisi penuh dari pagi sampai malam.",
+          "Venue punya ruang breakout yang tenang, bukan hanya satu ballroom.",
+          "Tanggal check-in H+30 sudah disiapkan."
+        ]
+      },
+      {
+        "heading": "Kesimpulan",
+        "paragraphs": [
+          "Leadership retreat yang berhasil diukur dari apa yang berubah sebulan setelahnya, bukan dari seberapa seru hari H-nya. Siapkan pra-retreat, tutup setiap sesi dengan keputusan, dan kunci follow-up sebelum pulang.",
+          "Sedang menyiapkan leadership retreat di Bandung atau Jawa Barat? Tim kami bisa menyusun format sesi, venue yang tenang, dan aktivitas pendukungnya — proposal lengkap kami kirim dalam 24 jam."
+        ]
+      }
+    ],
+    internalLinks: [
+      {
+        "href": "/leadership-retreat-jawa-barat",
+        "label": "Leadership Retreat Jawa Barat",
+        "description": "Retreat untuk tim pimpinan — venue tenang, fasilitasi, dan follow-up."
+      },
+      {
+        "href": "/executive-offsite-bandung",
+        "label": "Executive Offsite Bandung",
+        "description": "Offsite strategis untuk direksi dan manajemen senior."
+      },
+      {
+        "href": "/company-retreat-bandung",
+        "label": "Company Retreat Bandung",
+        "description": "Retreat perusahaan dengan kombinasi sesi kerja dan aktivitas tim."
+      }
+    ],
+    relatedSlugs: ["executive-offsite-perusahaan-panduan", "annual-kick-off-meeting-januari", "checklist-villa-gathering-kantor"],
+  },
+
+  "outing-kantor-dibagi-beberapa-batch": {
+    slug: "outing-kantor-dibagi-beberapa-batch",
+    title: "Outing Kantor Dibagi Beberapa Batch, Perlu Nggak?",
+    excerpt: "Operasional tidak bisa berhenti sehari penuh? Outing kantor bisa dibagi beberapa batch. Ini kapan batch masuk akal, kapan sebaiknya dihindari, dan cara menjaga semua batch tetap adil.",
+    metaDescription: "Outing kantor dibagi beberapa batch: kapan perlu, kelebihan dan risikonya, plus tips supaya setiap batch dapat pengalaman yang sama.",
+    category: "Tanya Jawab",
+    tldr: [
+      "Batch masuk akal kalau operasional tidak boleh berhenti: toko, pabrik, layanan pelanggan, atau tim shift.",
+      "Kelebihannya: bisnis tetap jalan dan venue tidak perlu sebesar untuk seluruh karyawan sekaligus.",
+      "Risikonya: pengalaman antar-batch berbeda dan rasa 'satu perusahaan' berkurang kalau batch dibagi per divisi.",
+      "Kunci desain yang sama untuk semua batch, campur divisi di tiap batch, dan sediakan satu momen bersama."
+    ],
+    heroImage: IMAGES.groupShot1,
+    publishDate: "2026-12-08",
+    readTimeMin: 3,
+    author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
+    sections: [
+      {
+        "heading": "Jawaban singkat",
+        "paragraphs": [
+          "Perlu, kalau operasional Anda memang tidak bisa berhenti. Outing kantor dibagi beberapa batch adalah solusi umum untuk perusahaan dengan layanan yang harus tetap buka — retail, manufaktur, rumah sakit, call center, atau tim yang bekerja dengan sistem shift. Tapi batch punya konsekuensi yang perlu dirancang sejak awal."
+        ]
+      },
+      {
+        "heading": "Kapan batch masuk akal",
+        "paragraphs": [],
+        "bullets": [
+          "Ada layanan yang tidak boleh tutup, bahkan satu hari.",
+          "Jumlah karyawan terlalu besar untuk venue yang Anda incar.",
+          "Karyawan tersebar di beberapa kota atau cabang dengan jadwal berbeda.",
+          "Anda ingin kelompok yang lebih kecil supaya aktivitas tim lebih intens."
+        ]
+      },
+      {
+        "heading": "Risiko yang sering tidak disadari",
+        "paragraphs": [
+          "Batch kedua sering mendapat cerita dari batch pertama — termasuk soal games-nya — sehingga kejutan berkurang. Cuaca dan kondisi venue bisa berbeda antar-tanggal. Dan kalau batch dibagi per divisi, outing justru memperkuat sekat antartim, padahal tujuannya sering kebalikannya."
+        ]
+      },
+      {
+        "heading": "Tips supaya semua batch adil",
+        "paragraphs": [],
+        "numbered": [
+          "Kunci rundown, menu, dan aktivitas yang sama untuk semua batch — tuliskan di kontrak dengan vendor.",
+          "Campur divisi di setiap batch, bukan satu batch satu divisi.",
+          "Usahakan jarak antar-batch berdekatan supaya kondisi venue dan musim tidak jauh berbeda.",
+          "Minta tim vendor yang sama (MC, fasilitator) memegang semua batch.",
+          "Siapkan satu momen bersama — misalnya pesan video pimpinan yang sama di setiap batch, atau foto gabungan di akhir.",
+          "Minta peserta batch awal tidak membocorkan detail games; sedikit misteri membuat batch berikutnya tetap seru."
+        ]
+      },
+      {
+        "heading": "Soal biaya",
+        "paragraphs": [
+          "Beberapa komponen biasanya dihitung per batch — misalnya transport, MC, dan setup venue — sehingga total biaya bisa berbeda dibanding satu acara besar. Minta vendor merinci mana biaya per peserta dan mana biaya per batch, supaya perbandingannya jelas.",
+          "Kami bisa merancang outing beberapa batch dengan desain yang sama. Ceritakan jumlah karyawan dan pola shift tim Anda — kami kirim usulan pembagian batch beserta proposal dalam 24 jam."
+        ]
+      }
+    ],
+    internalLinks: [
+      {
+        "href": "/outing-kantor-bandung",
+        "label": "Outing Kantor Bandung",
+        "description": "Outing kantor 1 hari atau menginap, termasuk format beberapa batch."
+      },
+      {
+        "href": "/team-building-bandung",
+        "label": "Team Building Bandung",
+        "description": "Aktivitas tim yang bisa diulang konsisten di setiap batch."
+      }
+    ],
+    relatedSlugs: ["minimal-peserta-outing-kantor", "outing-kantor-hari-kerja-atau-akhir-pekan", "jumlah-peserta-outing-berubah-setelah-dp"],
+  },
+
+  "raker-dan-outing-kantor-digabung": {
+    slug: "raker-dan-outing-kantor-digabung",
+    title: "Raker dan Outing Kantor Digabung, Bisa Efektif?",
+    excerpt: "Banyak perusahaan menggabungkan rapat kerja (raker) dengan outing supaya hemat waktu dan biaya. Bisa efektif — asal urutannya benar dan kedua bagian tidak saling makan waktu.",
+    metaDescription: "Raker dan outing kantor digabung dalam satu acara? Bisa, asal urutan sesi tepat. Ini format yang kami sarankan dan kesalahan yang perlu dihindari.",
+    category: "Tanya Jawab",
+    tldr: [
+      "Raker dan outing kantor bisa digabung, dan sering lebih efisien karena peserta, venue, dan transport sudah satu paket.",
+      "Taruh sesi raker di pagi hari saat energi masih penuh; aktivitas outing setelahnya.",
+      "Format paling nyaman: 2 hari 1 malam — hari pertama raker plus aktivitas ringan, hari kedua outing penuh.",
+      "Jangan biarkan raker molor dan memotong jatah outing; peserta akan pulang merasa 'dikerjai'."
+    ],
+    heroImage: IMAGES.caseStudyTeamBuilding,
+    publishDate: "2026-12-09",
+    readTimeMin: 3,
+    author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
+    sections: [
+      {
+        "heading": "Jawaban singkat",
+        "paragraphs": [
+          "Bisa, dan cukup sering dilakukan. Menggabungkan raker dan outing kantor dalam satu acara menghemat waktu perjalanan, biaya venue, dan energi panitia. Syaratnya, kedua bagian punya porsi yang jelas dan dijaga ketat — raker tetap fokus, outing tetap terasa sebagai apresiasi."
+        ]
+      },
+      {
+        "heading": "Pilihan format",
+        "paragraphs": [],
+        "bullets": [
+          "1 hari: raker pagi sampai makan siang, lalu aktivitas tim di sore hari. Cocok untuk raker dengan agenda ringkas.",
+          "2 hari 1 malam: hari pertama raker plus aktivitas ringan sore, malam keakraban, hari kedua outing penuh. Pilihan paling seimbang.",
+          "Raker khusus manajemen + outing seluruh karyawan: manajemen datang sehari lebih awal untuk raker, karyawan lain menyusul untuk outing."
+        ]
+      },
+      {
+        "heading": "Kenapa raker sebaiknya duluan",
+        "paragraphs": [
+          "Setelah outbound atau games fisik, peserta lelah dan sulit fokus. Kalau raker ditaruh setelah aktivitas, diskusi cenderung pendek dan dangkal. Sebaliknya, outing setelah raker berfungsi sebagai 'hadiah' dan ruang untuk mencairkan suasana setelah diskusi yang mungkin alot."
+        ]
+      },
+      {
+        "heading": "Kesalahan yang sering terjadi",
+        "paragraphs": [],
+        "numbered": [
+          "Agenda raker terlalu banyak presentasi sehingga molor dan memotong waktu outing.",
+          "Venue punya ruang meeting bagus tapi area outdoor-nya sempit — atau sebaliknya.",
+          "Tidak ada jeda untuk ganti baju antara sesi formal dan aktivitas lapangan.",
+          "Seluruh karyawan diwajibkan ikut raker padahal materinya hanya relevan untuk manajemen."
+        ]
+      },
+      {
+        "heading": "Tips praktis",
+        "paragraphs": [
+          "Tetapkan batas waktu tiap presenter dan tunjuk satu orang sebagai penjaga waktu. Pilih venue yang punya ruang meeting dan area aktivitas berdekatan supaya transisi cepat. Kalau memungkinkan, hubungkan tema outing dengan hasil raker — misalnya games yang memakai istilah target tahun depan.",
+          "Ingin menggabungkan raker dan outing di Bandung? Kirim agenda raker Anda, kami susun rundown gabungan dan rekomendasi venue dalam proposal 24 jam."
+        ]
+      }
+    ],
+    internalLinks: [
+      {
+        "href": "/annual-meeting-organizer",
+        "label": "Annual Meeting Organizer",
+        "description": "Raker dan annual meeting di Bandung — dari ruang meeting sampai produksi."
+      },
+      {
+        "href": "/outing-kantor-bandung",
+        "label": "Outing Kantor Bandung",
+        "description": "Aktivitas outing setelah sesi kerja."
+      },
+      {
+        "href": "/venue-gathering-bandung",
+        "label": "Venue Gathering Bandung",
+        "description": "Venue dengan ruang meeting dan area aktivitas dalam satu lokasi."
+      }
+    ],
+    relatedSlugs: ["annual-kick-off-meeting-januari", "contoh-rundown-outing-kantor-1-hari", "games-team-building-indoor"],
+  },
+
+  "outing-kantor-ramah-muslim": {
+    slug: "outing-kantor-ramah-muslim",
+    title: "Outing Kantor Ramah Muslim: Ibadah, Halal, Ruang Sholat",
+    excerpt: "Outing kantor ramah Muslim bukan cuma soal makanan halal. Ini panduan menyusun rundown yang memberi ruang ibadah, memilih venue dan katering, sampai merancang aktivitas yang nyaman untuk semua peserta.",
+    metaDescription: "Panduan outing kantor ramah Muslim: rundown yang memberi waktu sholat, cek makanan halal, mushola di venue, dan aktivitas yang nyaman untuk semua.",
+    category: "Planning Guide",
+    tldr: [
+      "Masukkan waktu sholat ke rundown sejak awal, jangan berharap peserta 'menyelip' sendiri di sela games.",
+      "Hari Jumat butuh blok khusus di tengah hari untuk sholat Jumat — atau pilih hari lain.",
+      "Untuk makanan, tanyakan status halal katering dan restoran secara spesifik, termasuk untuk acara malam dan BBQ.",
+      "Cek mushola, tempat wudhu, dan arah kiblat di setiap lokasi — venue utama dan lokasi aktivitas.",
+      "Rancang aktivitas dan dresscode yang nyaman untuk peserta berhijab, dan sediakan alternatif untuk games dengan kontak fisik."
+    ],
+    heroImage: IMAGES.caseStudyLarge,
+    publishDate: "2026-12-10",
+    readTimeMin: 5,
+    author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
+    sections: [
+      {
+        "paragraphs": [
+          "Sebagian besar peserta outing kantor di Indonesia adalah Muslim, tapi rundown outing sering disusun seolah ibadah urusan masing-masing. Hasilnya: peserta buru-buru sholat di sela games, ada yang melewatkan waktu sholat, atau makan malam di restoran yang membuat sebagian orang ragu.",
+          "Outing kantor ramah Muslim artinya merancang acara yang memberi ruang ibadah dan kepastian halal sejak awal — tanpa membuat acara terasa kaku, dan tetap nyaman untuk rekan yang beragama lain."
+        ]
+      },
+      {
+        "heading": "1. Waktu sholat masuk rundown, bukan disisipkan",
+        "paragraphs": [
+          "Untuk outing 1 hari, minimal ada dua waktu sholat di tengah acara: Zuhur dan Ashar. Untuk acara menginap, tambahkan Maghrib, Isya, dan Subuh."
+        ],
+        "bullets": [
+          "Sediakan blok 20–30 menit untuk setiap waktu sholat, bukan 10 menit yang pasti molor.",
+          "Gabungkan Zuhur dengan makan siang supaya alurnya natural: sholat dulu, lalu makan, atau sebaliknya.",
+          "Hindari menaruh aktivitas puncak tepat di waktu Maghrib — misalnya games penutup yang mepet senja.",
+          "Cek jadwal sholat harian untuk Bandung di tanggal acara dan sesuaikan rundown."
+        ]
+      },
+      {
+        "heading": "2. Hari Jumat butuh perhatian khusus",
+        "paragraphs": [
+          "Kalau outing jatuh di hari Jumat, peserta laki-laki Muslim perlu waktu untuk sholat Jumat di tengah hari. Pastikan ada masjid yang terjangkau dari venue atau lokasi aktivitas, sediakan transport kalau jaraknya jauh, dan siapkan aktivitas ringan untuk peserta lain selama blok tersebut.",
+          "Kalau rundown Anda padat dengan aktivitas di lokasi terpencil, pertimbangkan memilih hari lain. Pertimbangan hari kerja atau akhir pekan sudah kami bahas di artikel tanya jawab terpisah."
+        ]
+      },
+      {
+        "heading": "3. Makanan halal: tanyakan spesifik",
+        "paragraphs": [
+          "Jangan berhenti di pertanyaan 'halal kan, ya?'. Beberapa hal yang perlu dicek:"
+        ],
+        "bullets": [
+          "Apakah katering atau restoran punya sertifikat halal, atau setidaknya tidak menyajikan babi dan minuman beralkohol.",
+          "Menu BBQ dan acara malam — bumbu, saus, dan daging yang dipakai sering luput dari pengecekan.",
+          "Snack dan coffee break dari pihak ketiga, bukan hanya makan utama.",
+          "Kalau makan malam di restoran umum, pilih tempat yang aman untuk seluruh rombongan, bukan hanya sebagian."
+        ]
+      },
+      {
+        "paragraphs": [
+          "Masukkan kebutuhan makanan khusus — halal, vegetarian, alergi — di form pendaftaran peserta, lalu teruskan ke vendor. Lebih mudah diatur di awal dibanding mencari pengganti di hari H."
+        ]
+      },
+      {
+        "heading": "4. Mushola, wudhu, dan arah kiblat di setiap lokasi",
+        "paragraphs": [
+          "Venue utama biasanya punya mushola. Yang sering terlupa adalah lokasi aktivitas: area outbound, kebun teh, atau lokasi offroad yang jauh dari bangunan."
+        ],
+        "numbered": [
+          "Saat survei lokasi, catat letak mushola dan tempat wudhu di setiap titik acara.",
+          "Kalau mushola kecil, tanyakan apakah ada ruang lain yang bisa dipakai untuk sholat berjamaah.",
+          "Siapkan beberapa sajadah dan mukena cadangan — tidak semua peserta membawa sendiri.",
+          "Tandai arah kiblat di kamar atau ruang yang dipakai sholat, terutama di villa.",
+          "Untuk lokasi aktivitas tanpa mushola, tentukan titik terdekat dan alokasikan waktu perjalanannya."
+        ]
+      },
+      {
+        "heading": "5. Aktivitas dan dresscode yang nyaman",
+        "paragraphs": [
+          "Aktivitas outing yang baik bisa diikuti semua orang tanpa ada yang merasa canggung."
+        ],
+        "bullets": [
+          "Dresscode: sarankan pakaian yang longgar dan sopan untuk aktivitas lapangan, supaya peserta berhijab tetap leluasa bergerak.",
+          "Kaos acara: sediakan pilihan lengan panjang kalau Anda membuat kaos seragam.",
+          "Games dengan kontak fisik — misalnya menggendong atau berpegangan erat — sebaiknya punya versi alternatif, atau kelompok dibagi dengan mempertimbangkan kenyamanan peserta.",
+          "Aktivitas air: sediakan opsi bagi peserta yang memilih tidak basah-basahan.",
+          "Hiburan malam: pastikan konsepnya cocok untuk seluruh peserta."
+        ]
+      },
+      {
+        "heading": "6. Kalau outing jatuh di bulan Ramadan",
+        "paragraphs": [
+          "Sebagian perusahaan tetap mengadakan acara tim saat Ramadan, biasanya dalam format yang lebih ringan. Kalau ini rencana Anda, ubah logikanya: aktivitas fisik berat dipindah atau diganti, acara utama digeser ke sore menjelang berbuka, dan buka bersama menjadi momen puncaknya.",
+          "Pastikan takjil dan makanan berbuka siap tepat waktu, ada jeda untuk sholat Maghrib sebelum makan besar, dan rundown tidak berlanjut terlalu malam supaya peserta masih bisa tarawih dan sahur dengan nyaman."
+        ]
+      },
+      {
+        "heading": "7. Inklusif untuk semua",
+        "paragraphs": [
+          "Ramah Muslim tidak berarti mengabaikan peserta lain. Selama blok sholat, sediakan kopi, ngobrol santai, atau aktivitas ringan untuk peserta non-Muslim, supaya tidak ada yang menunggu tanpa kegiatan. Hal yang sama berlaku sebaliknya: tanyakan juga kebutuhan ibadah atau makanan peserta dari agama lain."
+        ],
+        "callout": { "label": "Prinsip sederhana", "text": "Ibadah dan makanan bukan 'urusan pribadi peserta' saat acara dirancang perusahaan. Kalau perusahaan yang menyusun jadwal, perusahaan juga yang memberi ruangnya." }
+      },
+      {
+        "heading": "Checklist outing kantor ramah Muslim",
+        "paragraphs": [],
+        "bullets": [
+          "Waktu sholat ada di rundown dengan durasi yang realistis.",
+          "Rencana khusus kalau acara jatuh di hari Jumat.",
+          "Status halal katering, restoran, dan snack sudah dikonfirmasi.",
+          "Mushola dan tempat wudhu tercatat di setiap lokasi.",
+          "Sajadah dan mukena cadangan tersedia.",
+          "Alternatif untuk aktivitas dengan kontak fisik dan aktivitas air.",
+          "Form pendaftaran menanyakan kebutuhan makanan dan ibadah."
+        ]
+      },
+      {
+        "heading": "Kesimpulan",
+        "paragraphs": [
+          "Outing kantor yang ramah Muslim terasa lebih tenang untuk semua orang: tidak ada yang terburu-buru, tidak ada yang ragu dengan makanannya, dan acara tetap berjalan sesuai jadwal. Kuncinya ada di perencanaan, bukan di hari H.",
+          "Tim kami menyusun rundown dengan waktu ibadah, mengecek venue dan katering, dan merancang aktivitas yang nyaman untuk semua peserta. Ceritakan rencana outing Anda — proposal lengkap kami kirim dalam 24 jam."
+        ]
+      }
+    ],
+    internalLinks: [
+      {
+        "href": "/outing-kantor-bandung",
+        "label": "Outing Kantor Bandung",
+        "description": "Outing kantor dengan rundown yang memberi ruang ibadah."
+      },
+      {
+        "href": "/outbound-perusahaan-bandung",
+        "label": "Outbound Perusahaan Bandung",
+        "description": "Aktivitas outbound dengan opsi yang nyaman untuk semua peserta."
+      },
+      {
+        "href": "/corporate-gathering-bandung",
+        "label": "Corporate Gathering Bandung",
+        "description": "Gathering menginap dengan katering dan venue yang sudah dicek."
+      }
+    ],
+    relatedSlugs: ["contoh-rundown-outing-kantor-1-hari", "peserta-outing-tidak-kuat-aktivitas-fisik", "family-day-perusahaan"],
+  },
+
+  "kaos-seragam-outing-kantor": {
+    slug: "kaos-seragam-outing-kantor",
+    title: "Perlu Bikin Kaos Seragam untuk Outing Kantor?",
+    excerpt: "Kaos seragam outing kantor bisa bikin foto lebih kompak dan rombongan gampang dikenali — tapi tidak selalu wajib. Ini kapan perlu, kapan bisa dilewati, dan tips supaya kaosnya dipakai lagi setelah acara.",
+    metaDescription: "Kaos seragam outing kantor: kapan perlu, kapan tidak, dan tips memilih bahan, ukuran, serta desain supaya kaosnya tetap dipakai setelah acara.",
+    category: "Tanya Jawab",
+    tldr: [
+      "Kaos seragam outing kantor tidak wajib, tapi berguna untuk rombongan besar, lokasi ramai, dan foto bersama.",
+      "Bisa dilewati kalau pesertanya sedikit, budget terbatas, atau acaranya lebih formal.",
+      "Kumpulkan ukuran lewat form pendaftaran dan kunci datanya jauh sebelum tenggat produksi vendor kaos.",
+      "Desain yang tidak terlalu 'kantor' lebih mungkin dipakai lagi setelah acara."
+    ],
+    heroImage: IMAGES.offroad1,
+    publishDate: "2026-12-11",
+    readTimeMin: 3,
+    author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
+    sections: [
+      {
+        "heading": "Jawaban singkat",
+        "paragraphs": [
+          "Tidak wajib, tapi sering berguna. Kaos seragam outing kantor membantu panitia mengenali rombongan di lokasi ramai, membuat foto bersama terlihat kompak, dan memberi kesan acara yang disiapkan serius. Untuk outing kecil atau acara semi-formal, anggaran kaos bisa dialihkan ke hal lain."
+        ]
+      },
+      {
+        "heading": "Kapan kaos seragam layak dibuat",
+        "paragraphs": [],
+        "bullets": [
+          "Rombongan besar yang bergerak di tempat umum — tempat wisata, kebun teh, area outbound.",
+          "Ada games antartim: kaos beda warna per tim memudahkan fasilitator dan peserta.",
+          "Acara punya tema atau momen penting, misalnya ulang tahun perusahaan.",
+          "Dokumentasi akan dipakai untuk konten media sosial atau employer branding."
+        ]
+      },
+      {
+        "heading": "Kapan bisa dilewati",
+        "paragraphs": [],
+        "bullets": [
+          "Peserta sedikit dan aktivitasnya di satu venue tertutup.",
+          "Budget terbatas — lebih baik dialihkan ke makanan atau aktivitas.",
+          "Acara formal seperti gala dinner atau rapat kerja di hotel."
+        ]
+      },
+      {
+        "heading": "Tips supaya kaosnya tidak berakhir di lemari",
+        "paragraphs": [],
+        "numbered": [
+          "Kumpulkan ukuran lewat form pendaftaran, sertakan tabel ukuran dari vendor kaos supaya peserta tidak menebak.",
+          "Kunci data ukuran sebelum tenggat produksi yang diminta vendor kaos — perubahan mendadak paling sering bikin kaos telat.",
+          "Pilih bahan sesuai aktivitas: yang nyaman dan cepat kering untuk outbound, katun yang adem untuk acara santai.",
+          "Sediakan opsi lengan panjang untuk peserta yang membutuhkannya.",
+          "Buat desain yang enak dipakai sehari-hari: logo kecil, warna netral, kalimat yang relate dengan tim — bukan logo besar di dada.",
+          "Siapkan beberapa kaos cadangan berbagai ukuran untuk peserta yang salah ukuran atau mendaftar belakangan."
+        ]
+      },
+      {
+        "heading": "Sudah termasuk paket atau belum?",
+        "paragraphs": [
+          "Tergantung paketnya. Di struktur harga kami, kaos dan merchandise tidak termasuk di tier Foundation dan Elevated, sedangkan tier Signature sudah mencakup kaos premium dan tas. Rinciannya bisa dilihat di halaman Transparansi Harga. Kalau perusahaan sudah punya vendor kaos sendiri, kami tinggal menyesuaikan warna tim dengan konsep games.",
+          "Ingin outing kantor yang kompak dari kaos sampai rundown? Kirim rencana Anda, kami siapkan proposal dalam 24 jam."
+        ]
+      }
+    ],
+    internalLinks: [
+      {
+        "href": "/pricing",
+        "label": "Transparansi Harga",
+        "description": "Lihat tier mana yang sudah termasuk kaos dan merchandise."
+      },
+      {
+        "href": "/team-building-bandung",
+        "label": "Team Building Bandung",
+        "description": "Games antartim dengan pembagian warna tim."
+      },
+      {
+        "href": "/outbound-perusahaan-bandung",
+        "label": "Outbound Perusahaan Bandung",
+        "description": "Aktivitas lapangan yang butuh pakaian nyaman."
+      }
+    ],
+    relatedSlugs: ["yang-termasuk-paket-outing-kantor", "jumlah-peserta-outing-berubah-setelah-dp", "games-team-building-indoor"],
+  },
   "yang-termasuk-paket-outing-kantor": {
     slug: "yang-termasuk-paket-outing-kantor",
     title: "Apa Saja yang Sudah Termasuk di Paket Outing Kantor?",
