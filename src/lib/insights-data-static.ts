@@ -43,6 +43,477 @@ export type Insight = {
 };
 
 const INSIGHTS: Record<string, Insight> = {
+  "team-building-tim-hybrid-remote": {
+    slug: "team-building-tim-hybrid-remote",
+    title: "Team Building Tim Hybrid & Remote: Format yang Pas",
+    excerpt: "Tim yang biasanya ketemu lewat layar butuh team building yang berbeda. Ini cara merancang pertemuan tatap muka yang langsung terasa manfaatnya — dari pilihan format sampai menjaga momentum setelah pulang.",
+    metaDescription: "Team building tim hybrid dan remote: pilihan format, aktivitas yang bikin kenal beneran, logistik peserta dari banyak kota, dan cara menjaga momentum.",
+    category: "Program Design",
+    tldr: [
+      "Team building tim hybrid bukan soal games paling seru, tapi memanfaatkan momen langka saat semua orang akhirnya ada di satu ruangan.",
+      "Pilih satu tujuan utama: saling kenal, memperbaiki cara kerja jarak jauh, atau merayakan pencapaian — jangan semuanya sekaligus.",
+      "Campur 'orang kantor' dan 'orang remote' di setiap kelompok, dan sisakan waktu ngobrol bebas yang cukup.",
+      "Pulang membawa satu hasil konkret, misalnya kesepakatan cara kerja tim, supaya pertemuannya terasa di hari kerja berikutnya."
+    ],
+    heroImage: IMAGES.packageAnnualGathering,
+    publishDate: "2026-12-14",
+    readTimeMin: 6,
+    author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
+    sections: [
+      {
+        "paragraphs": [
+          "Team building tim hybrid punya tantangan yang tidak dimiliki tim yang tiap hari ketemu di kantor. Sebagian anggota sudah kerja bareng berbulan-bulan tapi baru kenal wajah dari kotak kecil di layar. Sebagian lain ke kantor hampir tiap hari dan sudah punya geng makan siang sendiri. Begitu mereka dikumpulkan di satu tempat, rancangan acaranya menentukan: apakah jarak itu mengecil, atau malah makin kelihatan.",
+          "Kabar baiknya, tim hybrid dan remote biasanya justru paling antusias dengan pertemuan tatap muka — karena jarang. Tugas Anda adalah memastikan momen langka itu tidak habis untuk presentasi panjang."
+        ]
+      },
+      {
+        "heading": "Kenapa tim hybrid butuh desain yang berbeda",
+        "paragraphs": [
+          "Di tim yang selalu bertemu, team building sering berfungsi sebagai penyegaran. Di tim hybrid, fungsinya lebih mendasar: membangun rasa percaya yang sulit tumbuh lewat chat dan video call. Orang lebih mudah menafsirkan pesan singkat dengan positif kalau pernah tertawa bareng pengirimnya.",
+          "Ada juga jebakan yang khas: kelompok yang sering ke kantor cenderung berkumpul dengan sesamanya, sementara anggota remote merasa seperti tamu. Kalau acara tidak sengaja mencampur mereka, team building malah mempertegas sekat."
+        ]
+      },
+      {
+        "heading": "Mulai dari satu tujuan utama",
+        "paragraphs": [
+          "Tanyakan ke pimpinan tim: kalau acara ini berhasil, apa yang berubah di hari kerja berikutnya? Jawabannya biasanya jatuh ke salah satu dari tiga ini."
+        ],
+        "bullets": [
+          "Saling kenal — cocok untuk tim yang banyak anggota baru atau baru dibentuk. Porsi terbesar untuk aktivitas kelompok kecil dan waktu ngobrol.",
+          "Memperbaiki cara kerja — cocok untuk tim yang sering salah paham soal prioritas, jam respons, atau pembagian tugas. Ada sesi kerja terfasilitasi.",
+          "Merayakan — cocok setelah proyek besar atau akhir tahun. Fokus ke apresiasi, makan malam, dan pengalaman yang menyenangkan."
+        ]
+      },
+      {
+        "heading": "Tiga format yang sering dipakai",
+        "paragraphs": [],
+        "numbered": [
+          "Meetup 1 hari di Bandung — cocok kalau sebagian besar anggota tinggal di Jabodetabek atau Bandung. Pagi aktivitas tim, siang sesi kerja singkat, sore ditutup dengan makan bersama.",
+          "Onsite 2 hari 1 malam — pilihan paling seimbang untuk tim yang datang dari banyak kota. Hari pertama dimulai siang supaya peserta sempat tiba, malamnya keakraban, hari kedua sesi kerja dan aktivitas outdoor.",
+          "Pemanasan virtual + satu pertemuan tatap muka — beberapa sesi online ringan dijalankan tim internal sebelum acara (misalnya perkenalan atau pembagian kelompok), lalu puncaknya bertemu langsung di Bandung."
+        ]
+      },
+      {
+        "heading": "Aktivitas yang bikin kenal beneran",
+        "paragraphs": [
+          "Untuk tim hybrid, aktivitas terbaik adalah yang memaksa orang ngobrol, bukan sekadar adu fisik. Beberapa yang biasanya berhasil:"
+        ],
+        "bullets": [
+          "Kelompok campuran yang sudah diatur panitia: setiap kelompok berisi anggota remote dan anggota yang sering ke kantor, dari divisi berbeda.",
+          "Sistem buddy: setiap anggota remote dipasangkan dengan satu rekan sejak kedatangan sampai pulang.",
+          "Tantangan kolaboratif yang butuh pembagian peran — misalnya membangun sesuatu bersama atau memecahkan teka-teki berantai — lalu didebrief singkat.",
+          "Sesi cerita: tiap orang membawa satu foto meja kerjanya di rumah atau di kota asalnya. Ringan, tapi membuka percakapan.",
+          "Sesi foto profil baru untuk aplikasi chat kantor. Kedengarannya sepele, tapi foto yang akrab membuat video call berikutnya terasa lebih dekat."
+        ]
+      },
+      {
+        "heading": "Hasil konkret: kesepakatan cara kerja tim",
+        "paragraphs": [
+          "Sisihkan satu sesi untuk menyusun kesepakatan cara kerja (working agreement). Topiknya praktis: kapan pakai chat dan kapan langsung call, jam berapa pesan boleh dibalas besok, bagaimana menandai hal yang mendesak, dan seberapa sering tim bertemu tatap muka.",
+          "Sesi ini paling efektif dipandu fasilitator netral, bukan atasan langsung, supaya semua orang berani bicara. Hasilnya ditulis di satu halaman dan dibagikan sebelum semua orang pulang."
+        ]
+      },
+      {
+        "heading": "Logistik khusus untuk peserta dari banyak kota",
+        "paragraphs": [
+          "Peserta yang datang dari kota berbeda berarti jadwal tiba berbeda. Jangan taruh sesi penting di jam kedatangan; isi dengan registrasi santai dan makan siang. Tentukan titik penjemputan yang jelas — bandara, stasiun, atau titik kumpul di Jakarta — dan satu orang yang memegang daftar kedatangan.",
+          "Bahas juga dari awal siapa yang menanggung biaya perjalanan ke Bandung, karena ini sering jadi pertanyaan peserta remote. Kalau ada yang tidak bisa hadir, siapkan cara agar mereka tetap merasa diikutkan, misalnya kiriman paket kecil atau rekaman pesan pimpinan."
+        ]
+      },
+      {
+        "heading": "Checklist persiapan",
+        "paragraphs": [],
+        "numbered": [
+          "Sepakati satu tujuan utama dengan pimpinan tim.",
+          "Tentukan format dan tanggal yang masuk akal untuk peserta dari kota terjauh.",
+          "Kumpulkan data kedatangan, kebutuhan makan, dan kebutuhan khusus lewat satu formulir.",
+          "Susun kelompok campuran dan pasangan buddy sebelum hari H.",
+          "Batasi presentasi; prioritaskan aktivitas kelompok kecil dan waktu ngobrol bebas.",
+          "Jadwalkan satu sesi kesepakatan cara kerja dengan fasilitator.",
+          "Siapkan rencana tindak lanjut sebelum acara selesai."
+        ]
+      },
+      {
+        "heading": "Menjaga momentum setelah pulang",
+        "paragraphs": [
+          "Energi setelah bertemu langsung biasanya turun dalam beberapa minggu kalau tidak dirawat. Bagikan foto acara di kanal tim, tempel kesepakatan cara kerja di tempat yang mudah dilihat, dan jadwalkan satu sesi singkat untuk mengecek apakah kesepakatan itu dijalankan. Ritual kecil yang rutin — misalnya obrolan santai mingguan tanpa agenda — membantu rasa dekat bertahan sampai pertemuan berikutnya.",
+          "Sedang merancang pertemuan tim hybrid atau remote di Bandung? Ceritakan jumlah peserta, kota asal mereka, dan tujuan utamanya. Kami kirim usulan format dan proposal dalam 24 jam."
+        ]
+      }
+    ],
+    internalLinks: [
+      {
+        "href": "/team-building-bandung",
+        "label": "Team Building Bandung",
+        "description": "Aktivitas tim terfasilitasi untuk tim yang jarang bertemu langsung."
+      },
+      {
+        "href": "/company-retreat-bandung",
+        "label": "Company Retreat Bandung",
+        "description": "Format menginap untuk tim yang datang dari banyak kota."
+      },
+      {
+        "href": "/outing-kantor-bandung",
+        "label": "Outing Kantor Bandung",
+        "description": "Meetup 1 hari di Bandung untuk tim Jabodetabek."
+      }
+    ],
+    relatedSlugs: ["games-team-building-indoor", "karyawan-tidak-mau-ikut-outing-kantor", "raker-dan-outing-kantor-digabung"],
+  },
+
+  "pembagian-kamar-outing-kantor": {
+    slug: "pembagian-kamar-outing-kantor",
+    title: "Pembagian Kamar Outing Kantor Menginap, Gimana Adilnya?",
+    excerpt: "Urusan siapa sekamar dengan siapa sering bikin panitia pusing. Ini aturan dasar pembagian kamar, pilihan metodenya, dan tips supaya tidak ada drama di hari H.",
+    metaDescription: "Pembagian kamar outing kantor menginap: aturan dasar, pilih sendiri atau diacak, kamar untuk pimpinan, kebutuhan khusus, dan tips menyusun rooming list.",
+    category: "Tanya Jawab",
+    tldr: [
+      "Tetapkan aturan pembagian kamar sejak pendaftaran, bukan menjelang berangkat.",
+      "Aturan dasar: sekamar dengan sesama jenis kelamin, kecuali pasangan suami-istri yang sama-sama peserta.",
+      "Pilih metodenya: peserta memilih teman sekamar, diacak lintas divisi, atau campuran keduanya.",
+      "Tanyakan kebutuhan khusus lewat formulir dan tunjuk satu PIC untuk urusan tukar kamar."
+    ],
+    heroImage: IMAGES.packageExecutiveOffsite,
+    publishDate: "2026-12-15",
+    readTimeMin: 3,
+    author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
+    sections: [
+      {
+        "heading": "Jawaban singkat",
+        "paragraphs": [
+          "Pembagian kamar outing kantor terasa adil kalau aturannya jelas dan diumumkan sejak awal. Masalah biasanya muncul bukan karena aturannya buruk, tapi karena aturannya baru diputuskan H-2 dan setiap orang punya ekspektasi sendiri."
+        ]
+      },
+      {
+        "heading": "Aturan dasar yang umum dipakai",
+        "paragraphs": [],
+        "bullets": [
+          "Satu kamar diisi sesama jenis kelamin, kecuali pasangan suami-istri yang keduanya peserta.",
+          "Jumlah orang per kamar mengikuti tipe kamar dan kapasitas tempat tidur — jangan memaksakan extra bed tanpa persetujuan venue.",
+          "Kebijakan kamar untuk pimpinan (misalnya kamar sendiri untuk direksi) sebaiknya diputuskan dan dikomunikasikan terbuka, bukan diam-diam."
+        ]
+      },
+      {
+        "heading": "Tiga cara membagi kamar",
+        "paragraphs": [],
+        "numbered": [
+          "Pilih sendiri — peserta menulis nama teman sekamar di formulir. Paling nyaman, tapi peserta baru atau yang pendiam bisa kesulitan mencari pasangan.",
+          "Diacak lintas divisi — mendukung tujuan bonding, tapi beri tahu sejak awal supaya tidak ada yang kaget.",
+          "Campuran — peserta boleh memilih satu teman, sisanya diatur panitia. Biasanya paling diterima."
+        ]
+      },
+      {
+        "heading": "Kebutuhan khusus yang perlu ditanyakan",
+        "paragraphs": [
+          "Tambahkan satu pertanyaan terbuka di formulir pendaftaran: ada kebutuhan khusus soal kamar? Jawaban yang sering muncul antara lain ibu menyusui yang butuh privasi, peserta dengan kondisi kesehatan tertentu, kesulitan naik tangga, atau peserta yang sadar dirinya mendengkur keras. Jawaban ini cukup diketahui panitia inti, tidak perlu diumumkan."
+        ]
+      },
+      {
+        "heading": "Kalau menginap di villa",
+        "paragraphs": [
+          "Kamar villa jarang seragam — ada kamar utama dengan kamar mandi dalam, ada kamar kecil yang berbagi kamar mandi. Supaya tidak ada yang merasa dianaktirikan, umumkan aturan pembagiannya: misalnya kamar terbaik untuk peserta tertentu yang disepakati, atau diundi secara terbuka."
+        ]
+      },
+      {
+        "heading": "Tips menyusun rooming list",
+        "paragraphs": [],
+        "bullets": [
+          "Kumpulkan data kamar bersamaan dengan pendaftaran peserta.",
+          "Kirim rooming list final ke venue sesuai tenggat yang mereka minta.",
+          "Bagikan daftar kamar ke peserta sebelum berangkat supaya check-in cepat.",
+          "Tunjuk satu PIC untuk permintaan tukar kamar; tukar kamar tanpa koordinasi bikin daftar kunci kacau."
+        ]
+      },
+      {
+        "paragraphs": [
+          "Butuh bantuan menyusun rooming list atau memilih villa dengan komposisi kamar yang pas? Kirim jumlah peserta dan komposisinya — kami siapkan usulan venue dan proposal dalam 24 jam."
+        ]
+      }
+    ],
+    internalLinks: [
+      {
+        "href": "/villa-gathering-bandung",
+        "label": "Villa Gathering Bandung",
+        "description": "Villa untuk gathering menginap dengan komposisi kamar yang sesuai tim."
+      },
+      {
+        "href": "/corporate-gathering-bandung",
+        "label": "Corporate Gathering Bandung",
+        "description": "Gathering 2 hari 1 malam, termasuk pengaturan rooming list."
+      }
+    ],
+    relatedSlugs: ["checklist-villa-gathering-kantor", "panitia-internal-outing-kantor", "jumlah-peserta-outing-berubah-setelah-dp"],
+  },
+
+  "menu-outing-kantor-vegetarian-alergi": {
+    slug: "menu-outing-kantor-vegetarian-alergi",
+    title: "Ada Peserta Vegetarian atau Alergi, Menu Outing Gimana?",
+    excerpt: "Satu peserta vegetarian dan satu yang alergi kacang bisa bikin panitia deg-degan saat makan siang. Ini cara mengatur menu outing kantor supaya semua orang makan dengan tenang.",
+    metaDescription: "Mengatur menu outing kantor untuk peserta vegetarian, vegan, dan alergi makanan: cara mendata, brief ke katering, label buffet, dan antisipasi di lokasi.",
+    category: "Tanya Jawab",
+    tldr: [
+      "Data kebutuhan makan sejak formulir pendaftaran: vegetarian, vegan, alergi apa, dan pantangan lain.",
+      "Serahkan daftarnya ke katering lengkap dengan nama peserta, bukan cuma jumlah.",
+      "Peserta vegetarian butuh lauk utama sendiri, bukan sekadar sayur dari menu biasa.",
+      "Untuk alergi berat, minta porsi terpisah atas nama peserta dan pastikan PIC tahu obat yang dibawa."
+    ],
+    heroImage: IMAGES.caseStudyExecutive,
+    publishDate: "2026-12-16",
+    readTimeMin: 3,
+    author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
+    sections: [
+      {
+        "heading": "Jawaban singkat",
+        "paragraphs": [
+          "Bisa diatur, asal didata sejak awal. Menu outing kantor untuk peserta vegetarian atau yang punya alergi bukan hal rumit bagi katering yang berpengalaman — yang sering bermasalah justru datanya datang terlambat, tidak lengkap, atau hilang di tengah jalan antara HR, panitia, dan katering."
+        ]
+      },
+      {
+        "heading": "Langkah mengaturnya",
+        "paragraphs": [],
+        "numbered": [
+          "Tambahkan pertanyaan kebutuhan makan di formulir pendaftaran: vegetarian, vegan, alergi (sebutkan bahan), dan pantangan lain.",
+          "Rekap per nama, lalu kirim ke vendor atau katering bersama daftar peserta final.",
+          "Minta katering mengonfirmasi menu pengganti secara tertulis sebelum hari H.",
+          "Di lokasi, minta label nama hidangan di meja buffet, terutama yang mengandung kacang, seafood, susu, atau telur.",
+          "Briefing satu PIC panitia yang memegang daftar peserta dengan alergi dan tahu siapa yang membawa obat pribadi."
+        ]
+      },
+      {
+        "heading": "Peserta vegetarian dan vegan",
+        "paragraphs": [
+          "Kesalahan paling umum: peserta vegetarian hanya kebagian nasi dan sayur dari menu buffet biasa. Minta katering menyiapkan lauk utama vegetarian, misalnya olahan tahu, tempe, atau jamur. Untuk peserta vegan, tegaskan juga soal telur, susu, dan kaldu hewani yang sering tersembunyi di bumbu."
+        ]
+      },
+      {
+        "heading": "Peserta dengan alergi makanan",
+        "paragraphs": [
+          "Untuk alergi ringan, label buffet biasanya cukup. Untuk alergi berat, mintalah porsi terpisah yang disiapkan atas nama peserta dan diantar langsung, bukan diambil dari buffet. Tanyakan juga ke katering soal risiko kontaminasi silang, misalnya minyak goreng yang dipakai bersama. Peserta tetap disarankan membawa obat pribadinya, dan panitia sebaiknya tahu lokasi fasilitas kesehatan terdekat dari venue."
+        ]
+      },
+      {
+        "heading": "Jangan lupa snack dan acara malam",
+        "paragraphs": [
+          "Perhatian sering hanya tertuju ke makan siang. Padahal coffee break, snack di bus, dan BBQ malam juga perlu versi pengganti. Untuk BBQ, siapkan pilihan sayur atau jagung bakar dan gunakan alat panggang terpisah untuk menu vegetarian. Kalau ada peserta yang membatasi gula, sediakan minuman tanpa gula di setiap sesi.",
+          "Soal makanan halal dan waktu ibadah, kami sudah membahasnya di artikel outing kantor ramah muslim."
+        ]
+      },
+      {
+        "paragraphs": [
+          "Punya peserta dengan kebutuhan makan beragam? Sertakan saja di brief Anda — kami teruskan ke katering dan cantumkan menu penggantinya di proposal 24 jam."
+        ]
+      }
+    ],
+    internalLinks: [
+      {
+        "href": "/outing-kantor-bandung",
+        "label": "Outing Kantor Bandung",
+        "description": "Outing kantor dengan pengaturan menu sesuai kebutuhan peserta."
+      },
+      {
+        "href": "/employee-gathering-bandung",
+        "label": "Employee Gathering Bandung",
+        "description": "Gathering karyawan skala besar, termasuk koordinasi katering."
+      }
+    ],
+    relatedSlugs: ["outing-kantor-ramah-muslim", "yang-termasuk-paket-outing-kantor", "peserta-outing-tidak-kuat-aktivitas-fisik"],
+  },
+
+  "transportasi-rombongan-jakarta-bandung": {
+    slug: "transportasi-rombongan-jakarta-bandung",
+    title: "Transportasi Rombongan Jakarta–Bandung: Bus, Elf, Kereta?",
+    excerpt: "Membawa satu kantor dari Jakarta ke Bandung bisa dengan bus pariwisata, Elf atau minibus, atau kereta. Ini kelebihan, kekurangan, dan cara memilih transportasi rombongan yang paling cocok untuk acara Anda.",
+    metaDescription: "Transportasi rombongan Jakarta–Bandung untuk outing kantor: bus, Elf/minibus, atau kereta? Kelebihan, kekurangan, cara memilih, dan checklist perjalanan.",
+    category: "Planning Guide",
+    tldr: [
+      "Bus pariwisata paling praktis untuk rombongan besar: berangkat dari kantor, langsung ke venue, dan bisa dipakai selama acara.",
+      "Elf atau minibus cocok untuk rombongan kecil, tim eksekutif, atau venue dengan akses jalan sempit.",
+      "Kereta membuat waktu tempuh lebih bisa diprediksi, tapi tetap butuh jemputan dari stasiun ke venue.",
+      "Kombinasi sering jadi jawaban terbaik — dan apa pun pilihannya, tunjuk koordinator di setiap kendaraan."
+    ],
+    heroImage: IMAGES.groupShot1,
+    publishDate: "2026-12-17",
+    readTimeMin: 6,
+    author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
+    sections: [
+      {
+        "paragraphs": [
+          "Transportasi rombongan Jakarta–Bandung adalah bagian outing kantor yang paling sering diremehkan, padahal di situlah hari peserta dimulai dan diakhiri. Perjalanan yang molor atau bikin mabuk bisa menghabiskan energi sebelum acara dimulai. Sebaliknya, perjalanan yang lancar membuat peserta tiba di venue dalam mood yang bagus.",
+          "Pilihannya pada dasarnya tiga: bus pariwisata, Elf atau minibus, dan kereta. Tidak ada yang selalu paling benar — semuanya tergantung jumlah peserta, lokasi venue, jadwal, dan anggaran."
+        ]
+      },
+      {
+        "heading": "Bus pariwisata: andalan rombongan besar",
+        "paragraphs": [
+          "Bus adalah pilihan paling umum untuk outing kantor. Peserta berkumpul di kantor, berangkat bersama, dan turun langsung di venue. Bus juga bisa dipakai untuk perpindahan antar-lokasi selama acara, dan bagasi yang banyak tidak jadi masalah. Perjalanannya sendiri bisa jadi bagian acara: games ringan, karaoke, atau perkenalan kelompok.",
+          "Kekurangannya, bus tetap bergantung pada kondisi jalan tol dan jalan menuju venue. Akhir pekan dan musim libur bisa membuat perjalanan jauh lebih lama dari rencana. Selain itu, tidak semua venue di dataran tinggi Bandung bisa dimasuki bus besar — beberapa punya akses sempit atau menanjak sehingga peserta perlu pindah ke kendaraan yang lebih kecil di titik tertentu. Ini wajib dicek sebelum memesan."
+        ]
+      },
+      {
+        "heading": "Elf, Hiace, dan minibus: lincah untuk grup kecil",
+        "paragraphs": [
+          "Untuk rombongan kecil, tim manajemen, atau venue dengan jalan sempit, kendaraan seperti Elf, Hiace, atau minibus lebih fleksibel. Kendaraan kecil juga lebih mudah menyesuaikan titik jemput yang berbeda-beda.",
+          "Kalau rombongannya besar, menggunakan banyak kendaraan kecil berarti konvoi yang lebih panjang dan koordinasi yang lebih rumit — lebih banyak sopir, lebih banyak titik yang bisa terpisah. Untuk tim eksekutif yang ingin perjalanan lebih nyaman dan privat, kendaraan premium sering jadi pilihan."
+        ]
+      },
+      {
+        "heading": "Kereta: waktu tempuh lebih bisa diprediksi",
+        "paragraphs": [
+          "Ada dua jenis layanan kereta Jakarta–Bandung: kereta cepat Whoosh yang berangkat dari Stasiun Halim, dan kereta reguler seperti Argo Parahyangan dari Gambir. Kelebihan utamanya, perjalanan tidak terpengaruh macet tol, sehingga jadwal acara lebih aman.",
+          "Tapi stasiun bukan venue. Peserta tetap perlu dijemput dari stasiun di Bandung ke lokasi acara, dan dari kantor masing-masing ke stasiun di Jakarta. Tiket rombongan perlu dipesan jauh hari, terutama di musim libur, dan kursi bisa terpencar di beberapa gerbong. Bagasi besar dan perlengkapan acara juga sebaiknya dikirim terpisah."
+        ]
+      },
+      {
+        "heading": "Cara memilih dengan cepat",
+        "paragraphs": [],
+        "bullets": [
+          "Pilih bus kalau rombongan besar, titik kumpul satu, venue bisa dimasuki bus, dan bus dibutuhkan juga selama acara.",
+          "Pilih Elf atau minibus kalau rombongan kecil, titik jemput berbeda-beda, atau akses venue sempit.",
+          "Pilih kereta kalau jadwal acara ketat, banyak peserta tidak suka perjalanan darat panjang, dan ada jemputan yang siap di stasiun Bandung.",
+          "Pilih kombinasi kalau kebutuhannya campur — misalnya peserta naik kereta, sementara panitia dan perlengkapan berangkat lebih dulu dengan mobil."
+        ]
+      },
+      {
+        "heading": "Tips perjalanan rombongan yang lancar",
+        "paragraphs": [
+          "Apa pun moda yang dipilih, perjalanan rombongan butuh penanggung jawab yang jelas. Beberapa kebiasaan yang membuat perjalanan aman dan tidak bikin stres:"
+        ],
+        "numbered": [
+          "Berangkat pagi dan hindari jam padat serta awal musim libur panjang.",
+          "Tunjuk satu koordinator per kendaraan atau per gerbong yang memegang daftar penumpang dan nomor telepon peserta.",
+          "Lakukan absensi sebelum berangkat, setelah setiap pemberhentian, dan sebelum perjalanan pulang.",
+          "Rencanakan satu pemberhentian di rest area untuk toilet dan peregangan.",
+          "Sediakan air minum, snack, kantong plastik, dan obat antimabuk di setiap kendaraan.",
+          "Sepakati batas waktu menunggu peserta yang terlambat dan umumkan sejak awal.",
+          "Simpan nomor sopir dan koordinator di satu grup chat panitia."
+        ]
+      },
+      {
+        "heading": "Yang perlu ditanyakan ke penyedia transport",
+        "paragraphs": [],
+        "bullets": [
+          "Kondisi dan usia armada, serta dokumen kelaikan kendaraan (seperti KIR) yang masih berlaku.",
+          "Apakah sopir sudah mengenal rute ke venue, termasuk jalan alternatif saat macet.",
+          "Pengaturan sopir untuk perjalanan pulang-pergi di hari yang sama, supaya sopir tidak kelelahan.",
+          "Biaya tambahan yang mungkin muncul: tol, parkir, makan sopir, atau lembur kalau acara molor.",
+          "Kendaraan pengganti kalau ada armada yang bermasalah di jalan."
+        ]
+      },
+      {
+        "heading": "Pertanyaan yang sering muncul",
+        "paragraphs": [],
+        "bullets": [
+          "Bolehkah peserta membawa kendaraan pribadi? Boleh, tapi absensi dan jadwal jadi lebih sulit dikontrol. Kalau diizinkan, minta mereka tetap lapor ke koordinator saat tiba dan saat pulang, dan pastikan venue punya parkir yang cukup.",
+          "Perlu kendaraan standby di venue? Untuk acara menginap, satu kendaraan kecil yang siaga berguna untuk keperluan darurat, misalnya mengantar peserta yang sakit ke fasilitas kesehatan.",
+          "Bagaimana dengan peserta dari kota lain? Tambahkan titik jemput di stasiun atau bandara, dan jadwalkan penjemputan sesuai jam tiba mereka."
+        ]
+      },
+      {
+        "heading": "Masukkan ke rundown, bukan hanya ke anggaran",
+        "paragraphs": [
+          "Transportasi sering dianggap urusan logistik terpisah, padahal sangat memengaruhi rundown. Beri buffer waktu untuk perjalanan berangkat, jangan menaruh sesi pembuka yang penting tepat di jam perkiraan tiba, dan tentukan jam pulang yang realistis supaya peserta sampai rumah tidak terlalu larut.",
+          "Di proposal kami, transportasi lokal di Bandung umumnya sudah termasuk, sedangkan transportasi Jakarta–Bandung pulang-pergi biasanya dihitung terpisah sesuai moda yang dipilih. Ceritakan jumlah peserta, titik berangkat, dan venue incaran Anda — kami bantu bandingkan pilihannya dalam proposal 24 jam."
+        ]
+      }
+    ],
+    internalLinks: [
+      {
+        "href": "/corporate-outing-bandung",
+        "label": "Corporate Outing Bandung",
+        "description": "Outing perusahaan dari Jakarta ke Bandung, lengkap dengan pengaturan transport."
+      },
+      {
+        "href": "/outing-kantor-bandung",
+        "label": "Outing Kantor Bandung",
+        "description": "Outing 1 hari atau menginap dengan rundown yang memperhitungkan perjalanan."
+      },
+      {
+        "href": "/team-building-bandung",
+        "label": "Team Building Bandung",
+        "description": "Aktivitas tim di Bandung untuk rombongan dari luar kota."
+      }
+    ],
+    relatedSlugs: ["outing-kantor-hari-kerja-atau-akhir-pekan", "outing-kantor-dibagi-beberapa-batch", "checklist-villa-gathering-kantor"],
+  },
+
+  "doorprize-outing-kantor": {
+    slug: "doorprize-outing-kantor",
+    title: "Doorprize Outing Kantor: Perlu Berapa dan Hadiah Apa?",
+    excerpt: "Doorprize bukan kewajiban, tapi sering jadi alasan peserta bertahan sampai acara selesai. Ini cara menentukan jumlah hadiah, mekanisme undian yang adil, dan ide hadiah yang tidak membosankan.",
+    metaDescription: "Doorprize outing kantor: perlu atau tidak, cara menentukan jumlah hadiah, mekanisme undian yang adil, waktu pembagian, dan ide hadiah yang disukai peserta.",
+    category: "Tanya Jawab",
+    tldr: [
+      "Doorprize outing kantor tidak wajib, tapi efektif menjaga energi dan membuat peserta bertahan sampai penutupan.",
+      "Tentukan jumlah dari anggaran: kombinasi beberapa hadiah utama yang berkesan dan banyak hadiah kecil biasanya terasa paling adil.",
+      "Undi pakai nomor registrasi atau undian digital, dan umumkan aturannya sebelum diundi.",
+      "Bagikan bertahap sepanjang acara, simpan hadiah utama untuk penutupan."
+    ],
+    heroImage: IMAGES.caseStudyLarge,
+    publishDate: "2026-12-18",
+    readTimeMin: 3,
+    author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
+    sections: [
+      {
+        "heading": "Jawaban singkat",
+        "paragraphs": [
+          "Doorprize outing kantor tidak wajib, tapi hampir selalu disukai. Selain bikin seru, doorprize punya fungsi praktis: peserta datang tepat waktu untuk registrasi dan tidak pulang duluan sebelum acara ditutup. Kuncinya ada di jumlah yang masuk akal dan aturan yang transparan."
+        ]
+      },
+      {
+        "heading": "Perlu berapa hadiah?",
+        "paragraphs": [
+          "Tidak ada angka baku. Mulai dari anggaran yang tersedia, lalu bagi menjadi dua kelompok: beberapa hadiah utama yang benar-benar diincar, dan banyak hadiah kecil supaya peluang menang terasa nyata. Satu hadiah mahal untuk ratusan peserta biasanya kurang seru dibanding banyak hadiah sedang yang sering diumumkan."
+        ]
+      },
+      {
+        "heading": "Mekanisme undian yang adil",
+        "paragraphs": [],
+        "numbered": [
+          "Gunakan nomor registrasi atau gelang peserta sebagai kupon — sekaligus mendorong semua orang registrasi.",
+          "Pakai undian digital di layar supaya semua orang melihat prosesnya langsung.",
+          "Umumkan aturan sebelum mulai: pemenang harus hadir saat namanya dipanggil, satu orang satu hadiah.",
+          "Putuskan apakah panitia dan pimpinan ikut diundi. Banyak perusahaan memilih tidak, supaya tidak muncul kesan 'orang dalam'.",
+          "Catat pemenang dan hadiahnya untuk laporan acara."
+        ]
+      },
+      {
+        "heading": "Kapan dibagikan",
+        "paragraphs": [
+          "Sebar doorprize kecil di beberapa jeda: setelah makan siang, saat coffee break, atau di sela malam keakraban. Hadiah utama disimpan untuk penutupan, supaya peserta tetap tinggal sampai foto bersama dan sambutan terakhir."
+        ]
+      },
+      {
+        "heading": "Ide hadiah yang disukai",
+        "paragraphs": [],
+        "bullets": [
+          "Voucher belanja atau e-wallet — praktis dan tidak perlu dibawa pulang.",
+          "Gadget kecil yang berguna sehari-hari, seperti earphone atau power bank.",
+          "Pengalaman: voucher menginap, makan malam, atau spa.",
+          "Tambahan cuti atau kerja dari rumah — cek dulu kebijakan HR sebelum dijanjikan.",
+          "Produk lokal Bandung, dari kopi sampai kerajinan, sebagai hadiah kecil yang khas."
+        ]
+      },
+      {
+        "paragraphs": [
+          "Hindari hadiah yang terlalu besar untuk dibawa pulang dengan bus. MC yang berpengalaman bisa membuat sesi undian jadi seru tanpa memakan waktu. Kami biasa mengatur sesi doorprize sebagai bagian rundown — kirim brief acara Anda, kami siapkan alurnya di proposal 24 jam."
+        ]
+      }
+    ],
+    internalLinks: [
+      {
+        "href": "/employee-gathering-bandung",
+        "label": "Employee Gathering Bandung",
+        "description": "Gathering karyawan lengkap dengan MC, undian, dan hiburan."
+      },
+      {
+        "href": "/corporate-gathering-bandung",
+        "label": "Corporate Gathering Bandung",
+        "description": "Gathering perusahaan dengan rundown yang menjaga energi sampai akhir."
+      }
+    ],
+    relatedSlugs: ["mc-outing-kantor-vendor-atau-internal", "kaos-seragam-outing-kantor", "games-team-building-indoor"],
+  },
+
   "5-pillar-corporate-outing-design": {
     slug: "5-pillar-corporate-outing-design",
     title:
@@ -821,10 +1292,13 @@ const INSIGHTS: Record<string, Insight> = {
       "3 format: casual bonding (santai, cocok semua demografi), team building fokus (dengan facilitator), premium 1-day (makan siang fine dining + dokumentasi).",
       "Buffer waktu 15-20 menit antar sesi adalah wajib — corporate outing selalu ada delay kecil di registration, F&B, dan perpindahan lokasi.",
       "Brief vendor tentang rundown minimal H-7. Brief ulang H-1. On-site briefing H-0 pagi.",
+      "Rombongan dari Jakarta? Geser semua jam dan sisakan buffer perjalanan — jangan taruh sesi penting di jam perkiraan tiba.",
+      "Sediakan slot ishoma di siang dan sore hari supaya peserta muslim bisa sholat tanpa terburu-buru.",
     ],
     heroImage: IMAGES.heroMain,
     publishDate: "2026-05-13",
-    readTimeMin: 8,
+    updatedDate: "2026-12-19",
+    readTimeMin: 10,
     author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
     sections: [
       {
@@ -843,10 +1317,10 @@ const INSIGHTS: Record<string, Insight> = {
           "09.00 — Arrival venue, registrasi, welcome snack",
           "09.30 — Ice breaker + welcome session (MC opens, quick intro games, energy setting)",
           "10.15 — Activity sesi 1: outdoor game light atau indoor creative challenge (sesuai venue)",
-          "12.00 — Makan siang (Indonesian buffet, dietary accommodation)",
+          "12.00 — Ishoma: makan siang (Indonesian buffet, dietary accommodation) + sholat Dzuhur",
           "13.00 — Break + free time (kolam renang, hammock area, foto)",
           "14.00 — Activity sesi 2: team challenge atau bonding workshop (lebih substantive dari sesi 1)",
-          "15.30 — Coffee break + doorprize / games kecil",
+          "15.30 — Coffee break + doorprize / games kecil (sekaligus jeda sholat Ashar)",
           "16.00 — Sharing & reflection circle (tiap tim share 1 highlight hari ini)",
           "16.30 — Closing ceremony, foto grup, ucapan terima kasih dari pimpinan",
           "17.00 — Persiapan pulang, loading bis",
@@ -858,9 +1332,9 @@ const INSIGHTS: Record<string, Insight> = {
         },
       },
       {
-        heading: "Format B: Team Building Fokus 1 Hari (dengan Certified Facilitator)",
+        heading: "Format B: Team Building Fokus 1 Hari (dengan Fasilitator)",
         paragraphs: [
-          "Format untuk objective spesifik — membangun trust, improve komunikasi antar departemen, atau post-merger alignment. Butuh certified facilitator, bukan MC biasa.",
+          "Format untuk objective spesifik — membangun trust, improve komunikasi antar departemen, atau post-merger alignment. Butuh fasilitator team building, bukan MC biasa.",
         ],
         numbered: [
           "07.30 — Kumpul + keberangkatan",
@@ -869,17 +1343,17 @@ const INSIGHTS: Record<string, Insight> = {
           "10.00 — Modul 1: Trust-building exercise (blind walk, fall-and-catch, atau collaborative art)",
           "11.00 — Debrief Modul 1: fasilitator extract insight, connect ke workplace reality",
           "11.30 — Modul 2: Communication challenge (broken telephone advanced, atau LEGO® serious play)",
-          "12.30 — Makan siang",
+          "12.30 — Ishoma: makan siang + sholat Dzuhur",
           "13.30 — Energizer post-lunch (high energy, 15 menit)",
           "13.45 — Modul 3: Problem-solving challenge atau leadership simulation",
           "15.00 — Debrief akhir: action commitment dari tiap tim",
-          "15.45 — Coffee break",
+          "15.45 — Coffee break + jeda sholat Ashar",
           "16.00 — Closing: commitment wall, closing ritual, foto",
           "16.30 — Persiapan pulang",
         ],
         callout: {
           label: "Penting",
-          text: "Format ini tidak bisa dijalankan oleh MC biasa atau panitia internal. Butuh certified facilitator (ICF ACC minimum) yang bisa run debrief session yang meaningful. Tanpa ini, modul team building jadi game yang menyenangkan tapi tidak ada transfer ke workplace.",
+          text: "Format ini tidak bisa dijalankan oleh MC biasa atau panitia internal. Butuh fasilitator berpengalaman yang terbiasa memandu sesi debrief — menarik pelajaran dari permainan dan menghubungkannya ke situasi kerja. Tanpa ini, modul team building jadi game yang menyenangkan tapi tidak ada transfer ke workplace.",
         },
       },
       {
@@ -915,13 +1389,42 @@ const INSIGHTS: Record<string, Insight> = {
           "Power bank komunal + charging station untuk peserta yang perlu dokumentasi / live story",
         ],
       },
+      {
+        heading: "Penyesuaian kalau rombongan berangkat dari Jakarta",
+        paragraphs: [
+          "Ketiga template di atas mengasumsikan perjalanan ke venue tidak terlalu jauh. Kalau rombongan berangkat dari Jakarta, waktu tempuh sangat bergantung pada hari dan kondisi tol, jadi rundown perlu digeser — bukan dipadatkan.",
+        ],
+        bullets: [
+          "Majukan jam kumpul dan berangkat sepagi mungkin; registrasi bisa dilakukan di bus supaya tidak makan waktu di venue.",
+          "Jadikan sesi pertama di venue sesuatu yang fleksibel (welcome snack, ice breaker singkat), bukan sesi inti yang tidak boleh terpotong.",
+          "Kurangi satu sesi aktivitas daripada memotong waktu makan dan istirahat.",
+          "Tentukan jam pulang yang realistis supaya peserta tidak sampai rumah terlalu larut, terutama kalau keesokan harinya hari kerja.",
+          "Kalau memakai kereta, hitung juga waktu penjemputan dari stasiun ke venue.",
+        ],
+      },
+      {
+        heading: "Plan B kalau hujan",
+        paragraphs: [
+          "Bandung di musim hujan sering cerah di pagi hari dan hujan di sore hari. Taruh aktivitas outdoor utama di pagi, sisakan sesi indoor untuk siang dan sore, dan pastikan venue punya ruang tertutup yang cukup untuk seluruh peserta. Tulis di rundown sesi mana yang pindah ke mana kalau hujan, dan siapa yang memutuskan perpindahannya.",
+        ],
+      },
+      {
+        heading: "FAQ rundown outing kantor 1 hari",
+        paragraphs: [],
+        bullets: [
+          "Berapa sesi aktivitas yang ideal? Dua sesi utama (pagi dan siang) sudah cukup untuk format 1 hari. Lebih dari itu, peserta cenderung lelah dan sesi terakhir tidak maksimal.",
+          "Perlu MC atau cukup panitia? Untuk grup kecil, panitia yang luwes bisa memandu. Untuk grup besar atau format dengan banyak transisi, MC membantu menjaga alur dan energi.",
+          "Kapan rundown dibagikan ke peserta? Cukup versi ringkas (jam kumpul, jam pulang, dress code, barang bawaan) beberapa hari sebelum acara. Rundown detail untuk panitia dan vendor.",
+          "Bagaimana kalau ada peserta yang tidak ikut aktivitas fisik? Siapkan peran alternatif seperti juri, pencatat skor, atau dokumentasi, supaya mereka tetap terlibat.",
+        ],
+      },
     ],
     internalLinks: [
       { href: "/outing-kantor-bandung", label: "Outing Kantor Bandung", description: "Gunakan rundown ini sebagai template dan serahkan eksekusinya ke kami." },
       { href: "/event-organizer-corporate-bandung", label: "EO Corporate Bandung", description: "EO yang bisa eksekusi rundown 1 hari dari A-Z dengan dedicated PM." },
       { href: "/corporate-gathering-bandung", label: "Corporate Gathering Bandung", description: "Template rundown 3D2N untuk event skala lebih besar." },
     ],
-    relatedSlugs: ["5-pillar-corporate-outing-design", "bandung-outing-tier-system", "indoor-vs-outdoor-corporate-outing"],
+    relatedSlugs: ["games-team-building-indoor", "outing-kantor-ramah-muslim", "mc-outing-kantor-vendor-atau-internal"],
     howTo: {
       name: "Cara Membuat Rundown Outing Kantor 1 Hari",
       description: "Langkah-langkah membuat rundown outing kantor 1 hari yang efektif dan profesional",
