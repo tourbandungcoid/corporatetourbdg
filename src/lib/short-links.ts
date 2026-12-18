@@ -1,5 +1,5 @@
 /**
- * Short tracked links — corporate.tourbandung.co.id/go/<code>
+ * Short tracked links — corporate.7summitstravel.com/go/<code>
  *
  * Use these anywhere a link leaves our control (IG bio, WA broadcast,
  * LinkedIn, email signature, Google Business Profile) so every visit

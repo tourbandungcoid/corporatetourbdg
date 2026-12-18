@@ -2,7 +2,7 @@
 
 B2B corporate outing, team building, and executive offsite — Bandung & Jawa Barat.
 
-Live site (production): `https://corporate.tourbandung.co.id`
+Live site (production): `https://corporate.7summitstravel.com`
 
 ## Stack
 

@@ -88,7 +88,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="About"
         title="Specialist corporate event design — sejak 2018."
-        description="corporate.tourbandung.co.id adalah unit specialized dari 7Summits Travel yang fokus 100% di market corporate (B2B). 400+ events delivered, 60+ venue partnership, tim senior dengan tenure 4+ tahun. Kami specialist — bukan generalist travel agent yang mencoba handle corporate."
+        description="corporate.7summitstravel.com adalah unit specialized dari 7Summits Travel yang fokus 100% di market corporate (B2B). 400+ events delivered, 60+ venue partnership, tim senior dengan tenure 4+ tahun. Kami specialist — bukan generalist travel agent yang mencoba handle corporate."
       />
 
       {/* Stats strip */}
@@ -163,7 +163,7 @@ export default function AboutPage() {
                 berbeda — strategic outcome, structured methodology, dedicated
                 accountability. Tidak bisa di-handle dengan generic travel
                 agent mindset. Kami pisahkan corporate unit jadi entitas
-                fokus — that&apos;s how corporate.tourbandung.co.id was born.
+                fokus — that&apos;s how corporate.7summitstravel.com was born.
               </p>
               <p>
                 Sekarang: 400+ events delivered, 100+ companies trusted,

@@ -41,10 +41,10 @@ export const metadata: Metadata = {
     follow: true,
   },
   alternates: {
-    canonical: "https://corporate.tourbandung.co.id",
+    canonical: "https://corporate.7summitstravel.com",
     languages: {
-      "id-ID": "https://corporate.tourbandung.co.id",
-      "x-default": "https://corporate.tourbandung.co.id",
+      "id-ID": "https://corporate.7summitstravel.com",
+      "x-default": "https://corporate.7summitstravel.com",
     },
   },
   viewport: {
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
 };
 
 function normalizeSiteUrl(input: string | undefined): URL {
-  const fallback = "https://corporate.tourbandung.co.id";
+  const fallback = "https://corporate.7summitstravel.com";
   if (!input) return new URL(fallback);
   const withProtocol = /^https?:\/\//i.test(input) ? input : `https://${input}`;
   try {

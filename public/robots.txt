@@ -16,7 +16,7 @@ Allow: /_next/static/
 Allow: /public/
 
 # Prefer HTTPS + www-less version
-Sitemap: https://corporate.tourbandung.co.id/sitemap.xml
+Sitemap: https://corporate.7summitstravel.com/sitemap.xml
 
 # AI/LLM crawlers — allow with specific rules
 User-agent: GPTBot

@@ -2,7 +2,7 @@
   "name": "tourbandung-corporate",
   "version": "0.1.0",
   "private": true,
-  "description": "B2B Corporate Lead Generation Engine — corporate.tourbandung.co.id",
+  "description": "B2B Corporate Lead Generation Engine — corporate.7summitstravel.com",
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",

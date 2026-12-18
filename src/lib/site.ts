@@ -11,7 +11,7 @@ export const SITE = {
   parentBrand: "7Summits Travel",
   tagline: "B2B Corporate Outing & Team Building Bandung",
   url:
-    process.env.NEXT_PUBLIC_SITE_URL ?? "https://corporate.tourbandung.co.id",
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://corporate.7summitstravel.com",
   googleMapsUrl: "https://maps.app.goo.gl/Qppfm6wPUYiKg26i9",
 } as const;
 

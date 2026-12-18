@@ -155,6 +155,6 @@ Villa dengan ruang indoor untuk acara kantor saat hujan di Bandung
 
 ## Distribusi (setelah publish)
 
-- **WA broadcast:** `https://corporate.tourbandung.co.id/go/wa?to=/insights/outing-kantor-musim-hujan-bandung&c=w43-outing-kantor-musim-`
-- **IG story link sticker:** `https://corporate.tourbandung.co.id/go/ig-story?to=/insights/outing-kantor-musim-hujan-bandung&c=w43`
-- **LinkedIn post:** `https://corporate.tourbandung.co.id/go/li?to=/insights/outing-kantor-musim-hujan-bandung&c=w43`
+- **WA broadcast:** `https://corporate.7summitstravel.com/go/wa?to=/insights/outing-kantor-musim-hujan-bandung&c=w43-outing-kantor-musim-`
+- **IG story link sticker:** `https://corporate.7summitstravel.com/go/ig-story?to=/insights/outing-kantor-musim-hujan-bandung&c=w43`
+- **LinkedIn post:** `https://corporate.7summitstravel.com/go/li?to=/insights/outing-kantor-musim-hujan-bandung&c=w43`

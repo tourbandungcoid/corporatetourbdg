@@ -36,7 +36,7 @@ export const FRAMEWORKS: Record<string, Framework> = {
     ],
     originalYear: 2018,
     citation:
-      "5-Pillar Corporate Outing Design™ — Tour Bandung Corporate, 2018-2026. Reference: https://corporate.tourbandung.co.id/methodology",
+      "5-Pillar Corporate Outing Design™ — Tour Bandung Corporate, 2018-2026. Reference: https://corporate.7summitstravel.com/methodology",
   },
 
   bandungTierSystem: {

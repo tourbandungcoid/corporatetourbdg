@@ -1,4 +1,4 @@
-# Content & Tracking Playbook — corporate.tourbandung.co.id
+# Content & Tracking Playbook — corporate.7summitstravel.com
 
 Panduan operasional untuk 3 rutinitas:
 
@@ -84,7 +84,7 @@ Urutan disesuaikan musim: akhir tahun, musim hujan, dan kick-off Januari.
 
 ### Short link (pakai ini, jangan tulis UTM manual)
 
-Format: `https://corporate.tourbandung.co.id/go/<kode>` — otomatis diarahkan ke website dengan UTM.
+Format: `https://corporate.7summitstravel.com/go/<kode>` — otomatis diarahkan ke website dengan UTM.
 
 | Tempat | Link | Channel di dashboard |
 |---|---|---|
@@ -116,7 +116,7 @@ Contoh: broadcast promo Desember → `/go/wa?to=/employee-gathering-bandung&c=pr
 
 ### Yang perlu diganti sekarang
 
-- [ ] Bio IG @7summitstravel → `corporate.tourbandung.co.id/go/ig` (kalau bio memakai link-in-bio tool, ganti link corporate di dalamnya)
+- [ ] Bio IG @7summitstravel → `corporate.7summitstravel.com/go/ig` (kalau bio memakai link-in-bio tool, ganti link corporate di dalamnya)
 - [ ] LinkedIn company page → field Website `/go/li`
 - [ ] Google Business Profile → field Website `/go/gbp`
 - [ ] Signature email semua tim (template sudah diperbarui di `src/lib/email-signature-template.ts`)

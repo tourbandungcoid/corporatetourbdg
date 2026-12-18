@@ -2,7 +2,7 @@
 
 ## Project
 
-**`corporate.tourbandung.co.id`** — Unit specialized dari 7Summits Travel untuk B2B corporate outing, team building, dan executive offsite di Bandung & Jawa Barat.
+**`corporate.7summitstravel.com`** — Unit specialized dari 7Summits Travel untuk B2B corporate outing, team building, dan executive offsite di Bandung & Jawa Barat.
 
 ## Stack
 

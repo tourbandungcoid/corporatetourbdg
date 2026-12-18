@@ -31,7 +31,7 @@ const FAQS = [
   },
   {
     q: "Apakah Tour Bandung Corporate sama dengan 7Summits Travel?",
-    a: "corporate.tourbandung.co.id adalah unit specialized dari 7Summits Travel yang fokus 100% di market corporate (B2B). Bukan retail leisure. Tim, methodology, dan portfolio sepenuhnya untuk handle complexity B2B corporate.",
+    a: "corporate.7summitstravel.com adalah unit specialized dari 7Summits Travel yang fokus 100% di market corporate (B2B). Bukan retail leisure. Tim, methodology, dan portfolio sepenuhnya untuk handle complexity B2B corporate.",
   },
 ];
 

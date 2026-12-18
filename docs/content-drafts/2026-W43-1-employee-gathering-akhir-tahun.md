@@ -153,6 +153,6 @@ Foto bersama peserta employee gathering perusahaan di Bandung
 
 ## Distribusi (setelah publish)
 
-- **WA broadcast:** `https://corporate.tourbandung.co.id/go/wa?to=/insights/employee-gathering-akhir-tahun&c=w43-employee-gathering-a`
-- **IG story link sticker:** `https://corporate.tourbandung.co.id/go/ig-story?to=/insights/employee-gathering-akhir-tahun&c=w43`
-- **LinkedIn post:** `https://corporate.tourbandung.co.id/go/li?to=/insights/employee-gathering-akhir-tahun&c=w43`
+- **WA broadcast:** `https://corporate.7summitstravel.com/go/wa?to=/insights/employee-gathering-akhir-tahun&c=w43-employee-gathering-a`
+- **IG story link sticker:** `https://corporate.7summitstravel.com/go/ig-story?to=/insights/employee-gathering-akhir-tahun&c=w43`
+- **LinkedIn post:** `https://corporate.7summitstravel.com/go/li?to=/insights/employee-gathering-akhir-tahun&c=w43`

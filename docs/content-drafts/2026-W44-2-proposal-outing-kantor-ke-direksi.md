@@ -145,6 +145,6 @@ Diskusi tim manajemen dalam pertemuan perencanaan acara perusahaan
 
 ## Distribusi (setelah publish)
 
-- **WA broadcast:** `https://corporate.tourbandung.co.id/go/wa?to=/insights/proposal-outing-kantor-ke-direksi&c=w44-proposal-outing-kant`
-- **IG story link sticker:** `https://corporate.tourbandung.co.id/go/ig-story?to=/insights/proposal-outing-kantor-ke-direksi&c=w44`
-- **LinkedIn post:** `https://corporate.tourbandung.co.id/go/li?to=/insights/proposal-outing-kantor-ke-direksi&c=w44`
+- **WA broadcast:** `https://corporate.7summitstravel.com/go/wa?to=/insights/proposal-outing-kantor-ke-direksi&c=w44-proposal-outing-kant`
+- **IG story link sticker:** `https://corporate.7summitstravel.com/go/ig-story?to=/insights/proposal-outing-kantor-ke-direksi&c=w44`
+- **LinkedIn post:** `https://corporate.7summitstravel.com/go/li?to=/insights/proposal-outing-kantor-ke-direksi&c=w44`

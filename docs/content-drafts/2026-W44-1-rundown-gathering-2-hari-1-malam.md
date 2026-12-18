@@ -148,6 +148,6 @@ Peserta gathering perusahaan mengikuti aktivitas outdoor di Bandung
 
 ## Distribusi (setelah publish)
 
-- **WA broadcast:** `https://corporate.tourbandung.co.id/go/wa?to=/insights/rundown-gathering-2-hari-1-malam&c=w44-rundown-gathering-2-`
-- **IG story link sticker:** `https://corporate.tourbandung.co.id/go/ig-story?to=/insights/rundown-gathering-2-hari-1-malam&c=w44`
-- **LinkedIn post:** `https://corporate.tourbandung.co.id/go/li?to=/insights/rundown-gathering-2-hari-1-malam&c=w44`
+- **WA broadcast:** `https://corporate.7summitstravel.com/go/wa?to=/insights/rundown-gathering-2-hari-1-malam&c=w44-rundown-gathering-2-`
+- **IG story link sticker:** `https://corporate.7summitstravel.com/go/ig-story?to=/insights/rundown-gathering-2-hari-1-malam&c=w44`
+- **LinkedIn post:** `https://corporate.7summitstravel.com/go/li?to=/insights/rundown-gathering-2-hari-1-malam&c=w44`

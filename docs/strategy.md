@@ -1,6 +1,6 @@
 # Tour Bandung Corporate — Strategy Master Document
 
-**Project:** `corporate.tourbandung.co.id`
+**Project:** `corporate.7summitstravel.com`
 **Stack:** Next.js + Supabase + Vercel
 **Last updated:** May 2026
 
@@ -27,7 +27,7 @@
 
 ### Mission
 
-Membangun **HIGH-CONVERSION B2B CORPORATE LEAD GENERATION ENGINE** untuk corporate.tourbandung.co.id — unit specialized dari 7Summits Travel yang fokus pada B2B corporate outing, team building, dan executive offsite di Bandung & Jawa Barat.
+Membangun **HIGH-CONVERSION B2B CORPORATE LEAD GENERATION ENGINE** untuk corporate.7summitstravel.com — unit specialized dari 7Summits Travel yang fokus pada B2B corporate outing, team building, dan executive offsite di Bandung & Jawa Barat.
 
 ### Target Market
 
@@ -98,7 +98,7 @@ Gen-Z & Millennial friendly · Corporate tapi fun · Smart casual · Premium tap
 ### Master Sitemap
 
 ```
-corporate.tourbandung.co.id/
+corporate.7summitstravel.com/
 ├── /                                 (Home)
 ├── /services                         (Service Hub — 10 services)
 │   └── /services/[slug]

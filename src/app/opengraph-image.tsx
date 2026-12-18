@@ -116,7 +116,7 @@ export default async function OpengraphImage() {
               alignItems: "center",
             }}
           >
-            corporate.tourbandung.co.id →
+            corporate.7summitstravel.com →
           </div>
         </div>
       </div>
