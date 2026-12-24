@@ -43,6 +43,565 @@ export type Insight = {
 };
 
 const INSIGHTS: Record<string, Insight> = {
+  "dokumentasi-event-kantor-employer-branding": {
+    slug: "dokumentasi-event-kantor-employer-branding",
+    title: "Dokumentasi Event Kantor untuk Employer Branding",
+    excerpt: "Foto outing biasanya berakhir di folder yang tidak pernah dibuka lagi. Ini cara merencanakan dokumentasi event kantor supaya hasilnya benar-benar kepakai untuk rekrutmen, LinkedIn, dan komunikasi internal.",
+    metaDescription: "Dokumentasi event kantor untuk employer branding: cara brief fotografer, shot list, izin peserta, dan ide konten yang bisa dipakai setelah acara selesai.",
+    category: "Planning Guide",
+    tldr: [
+      "Dokumentasi event kantor baru berguna untuk employer branding kalau tujuannya ditentukan sebelum acara, bukan setelah foto diterima.",
+      "Beri fotografer shot list yang berisi momen kerja sama dan interaksi, bukan hanya foto panggung dan foto bersama.",
+      "Minta izin peserta sejak registrasi dan sediakan cara mudah untuk yang tidak mau wajahnya dipublikasikan.",
+      "Siapkan jadwal tayang: beberapa foto cepat di hari yang sama, sisanya dicicil untuk konten beberapa minggu."
+    ],
+    heroImage: IMAGES.groupShot1,
+    publishDate: "2026-12-28",
+    readTimeMin: 6,
+    author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
+    sections: [
+      {
+        "paragraphs": [
+          "Dokumentasi event kantor sering diperlakukan sebagai pelengkap: ada fotografer, ada foto bersama, lalu semua file masuk ke satu folder yang jarang dibuka lagi. Padahal satu hari outing atau gathering bisa menghasilkan bahan employer branding yang sulit dibuat di kantor — orang-orang yang tertawa lepas, saling bantu, dan terlihat apa adanya.",
+          "Bedanya ada di perencanaan. Fotografer yang bagus tetap akan pulang dengan foto yang kurang kepakai kalau tidak tahu fotonya mau dipakai untuk apa. Jadi, mulailah dari sana."
+        ]
+      },
+      {
+        "heading": "Tentukan dulu: fotonya mau dipakai di mana?",
+        "paragraphs": [
+          "Sebelum bicara soal kamera dan drone, duduk sebentar dengan tim rekrutmen, komunikasi internal, dan siapa pun yang memegang media sosial perusahaan. Tanyakan bahan apa yang paling mereka butuhkan. Jawabannya akan menentukan format, orientasi gambar, dan momen yang harus ditangkap."
+        ],
+        "bullets": [
+          "Halaman karier: foto horizontal, cahaya bersih, memperlihatkan orang sedang berinteraksi.",
+          "LinkedIn perusahaan: kombinasi foto dan cerita singkat tentang apa yang dirayakan atau dipelajari tim.",
+          "Instagram atau TikTok: video vertikal pendek, spontan, dan tidak terlalu dipoles.",
+          "Internal: album lengkap untuk peserta, plus video rekap yang diputar di town hall berikutnya.",
+          "Presentasi rekrutmen dan onboarding: beberapa foto terbaik yang menggambarkan suasana kerja."
+        ]
+      },
+      {
+        "heading": "Shot list: momen yang sebaiknya tidak terlewat",
+        "paragraphs": [
+          "Tanpa arahan, dokumentasi cenderung penuh dengan foto panggung dan foto bersama. Keduanya perlu, tapi calon karyawan lebih penasaran dengan pertanyaan lain: orang-orang di sini seperti apa, dan rasanya kerja bareng mereka bagaimana? Shot list sederhana ini membantu menjawabnya."
+        ],
+        "numbered": [
+          "Kedatangan: sapaan pertama, registrasi, ekspresi saat bertemu rekan dari divisi atau kota lain.",
+          "Kerja sama: kelompok yang sedang berdiskusi, menyusun strategi, atau saling membantu di tengah games.",
+          "Reaksi: tawa, sorak, dan tepuk tangan penonton — sering lebih kuat daripada foto orang yang sedang tampil.",
+          "Pimpinan yang berbaur: makan bersama atau ikut games, bukan hanya berdiri di podium.",
+          "Detail: ID card, kaos, dekorasi, makanan, dan suasana venue sebagai foto pendukung.",
+          "Keragaman tim: pastikan semua divisi, usia, dan level muncul, bukan orang yang itu-itu saja.",
+          "Foto bersama: jadwalkan saat cahaya masih bagus dan semua peserta masih lengkap."
+        ]
+      },
+      {
+        "heading": "Cara memberi brief ke fotografer dan videografer",
+        "paragraphs": [
+          "Brief yang baik cukup satu halaman. Sertakan rundown, shot list, daftar orang penting yang harus terdokumentasi, dan contoh gaya foto yang disukai. Tunjuk juga satu orang panitia sebagai kontak di lapangan, supaya fotografer tahu harus bertanya ke siapa saat jadwal bergeser."
+        ],
+        "bullets": [
+          "Tujuan pemakaian dan orientasi yang dibutuhkan: horizontal, vertikal, atau keduanya.",
+          "Momen wajib beserta jamnya, misalnya sambutan direksi, penyerahan penghargaan, dan foto bersama.",
+          "Hal yang tidak boleh terekam: layar presentasi berisi data internal, dokumen, atau sesi tertutup.",
+          "Hasil akhir yang diharapkan: foto terpilih yang sudah diedit, video rekap, potongan video pendek, dan file mentah kalau diperlukan.",
+          "Tenggat pengiriman, termasuk beberapa foto cepat untuk diunggah di hari yang sama."
+        ]
+      },
+      {
+        "heading": "Izin peserta: bagian yang paling sering dilupakan",
+        "paragraphs": [
+          "Tidak semua orang nyaman wajahnya muncul di iklan lowongan kerja. Ikut acara kantor tidak otomatis berarti setuju fotonya dipublikasikan. Karena itu, pisahkan dua hal: dokumentasi untuk internal, dan pemakaian untuk publik.",
+          "Cara paling rapi adalah menambahkan pertanyaan izin di formulir registrasi, dengan penjelasan singkat fotonya akan dipakai di mana. Untuk peserta yang keberatan, sediakan penanda yang mudah dikenali, misalnya stiker warna di ID card, dan beri tahu fotografer artinya. Untuk acara yang melibatkan keluarga, minta izin orang tua sebelum memublikasikan foto anak."
+        ],
+        "callout": {
+          "label": "Catatan",
+          "text": "Formulir izin sebaiknya diperiksa tim legal atau HR Anda supaya sesuai dengan kebijakan perusahaan dan aturan pelindungan data pribadi. Siapkan juga cara bagi karyawan untuk meminta fotonya diturunkan di kemudian hari."
+        }
+      },
+      {
+        "heading": "Ubah satu acara jadi konten beberapa minggu",
+        "paragraphs": [
+          "Kesalahan umum berikutnya adalah mengunggah puluhan foto sekaligus, lalu selesai. Lebih baik dicicil, dengan satu cerita di setiap unggahan:"
+        ],
+        "numbered": [
+          "Hari H: tiga sampai lima foto cepat dengan caption pendek.",
+          "Minggu pertama: album lengkap dibagikan ke peserta, disusul ucapan terima kasih dari pimpinan.",
+          "Minggu kedua: video rekap di LinkedIn dan kanal internal.",
+          "Minggu ketiga: cerita dari satu atau dua karyawan tentang momen favorit mereka.",
+          "Setelahnya: foto terbaik masuk ke halaman karier, materi onboarding, dan presentasi rekrutmen."
+        ]
+      },
+      {
+        "heading": "Perlu video dan drone juga?",
+        "paragraphs": [
+          "Tergantung pemakaiannya. Kalau kebutuhan utamanya halaman karier dan album internal, fotografer yang peka momen sudah sangat membantu. Video layak ditambah kalau memang ada kanal yang akan memakainya. Drone menarik untuk acara outdoor berskala besar, tapi perlu izin venue dan bergantung pada cuaca, jadi jangan dijadikan satu-satunya andalan.",
+          "Cek juga apa yang sudah termasuk di paket Anda. Di struktur harga kami, foto dan video mulai termasuk di tier Elevated, sedangkan drone di tier Signature. Untuk tier Foundation, dokumentasi profesional dihitung terpisah."
+        ]
+      },
+      {
+        "heading": "Checklist sebelum hari H",
+        "paragraphs": [],
+        "bullets": [
+          "Tujuan pemakaian foto dan video sudah disepakati dengan tim rekrutmen dan komunikasi.",
+          "Shot list dan rundown sudah diterima fotografer.",
+          "Izin peserta sudah dikumpulkan, dan penanda untuk yang keberatan sudah siap.",
+          "Hak pakai foto untuk keperluan promosi tertulis di perjanjian dengan vendor.",
+          "Tenggat pengiriman dan tempat penyimpanan file sudah jelas.",
+          "Ada satu orang yang bertugas memilih foto dan menjadwalkan unggahan."
+        ]
+      },
+      {
+        "paragraphs": [
+          "Employer branding yang terasa jujur lahir dari acara yang memang dinikmati pesertanya. Dokumentasi hanya menangkap apa yang benar-benar terjadi. Kalau Anda sedang menyiapkan outing atau gathering dan ingin dokumentasinya dirancang dari awal, ceritakan kebutuhannya — kami masukkan ke rundown dan proposal dalam 24 jam."
+        ]
+      }
+    ],
+    internalLinks: [
+      {
+        "href": "/corporate-gathering-bandung",
+        "label": "Corporate Gathering Bandung",
+        "description": "Gathering perusahaan dengan rundown yang memberi ruang untuk dokumentasi."
+      },
+      {
+        "href": "/team-building-bandung",
+        "label": "Team Building Bandung",
+        "description": "Aktivitas kelompok yang menghasilkan momen kerja sama apa adanya."
+      },
+      {
+        "href": "/pricing",
+        "label": "Pricing Transparan",
+        "description": "Lihat tier mana yang sudah termasuk foto, video, dan drone."
+      }
+    ],
+    relatedSlugs: ["family-day-perusahaan", "kaos-seragam-outing-kantor", "yang-termasuk-paket-outing-kantor"],
+  },
+
+  "outing-kantor-sebelum-atau-setelah-ramadan": {
+    slug: "outing-kantor-sebelum-atau-setelah-ramadan",
+    title: "Outing Kantor Sebelum atau Setelah Ramadan?",
+    excerpt: "Awal 2027 terasa pendek karena Ramadan datang di bulan Februari. Ini cara memutuskan apakah outing kantor lebih pas digelar sebelum puasa, setelah Lebaran, atau diganti format buka bersama.",
+    metaDescription: "Outing kantor sebelum atau setelah Ramadan 2027? Bandingkan kelebihan, risiko, dan waktu persiapannya, plus opsi buka bersama untuk tim Anda.",
+    category: "Tanya Jawab",
+    tldr: [
+      "Outing kantor sebelum Ramadan cocok untuk kick-off dan aktivitas fisik, asal persiapan dimulai sekarang.",
+      "Setelah Lebaran lebih longgar untuk persiapan dan bisa digabung dengan halal bihalal.",
+      "Ramadan 2027 diperkirakan mulai sekitar minggu kedua Februari — tunggu penetapan resmi pemerintah.",
+      "Kalau waktunya terlalu mepet, buka bersama lebih masuk akal daripada outing yang dipaksakan."
+    ],
+    heroImage: IMAGES.packageExecutiveOffsite,
+    publishDate: "2026-12-29",
+    readTimeMin: 3,
+    author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
+    sections: [
+      {
+        "heading": "Jawaban singkat",
+        "paragraphs": [
+          "Pilih outing kantor sebelum Ramadan kalau tujuannya kick-off tahun baru atau banyak aktivitas fisik, dan tim Anda siap bergerak cepat. Pilih setelah Lebaran kalau rombongannya besar, anggarannya belum disetujui, atau Anda ingin sekalian halal bihalal.",
+          "Ramadan 2027 diperkirakan mulai sekitar minggu kedua Februari, dan Idulfitri jatuh sekitar minggu kedua Maret. Tanggal pastinya menunggu penetapan pemerintah, jadi beri jarak beberapa hari dari perkiraan itu."
+        ]
+      },
+      {
+        "heading": "Kalau digelar sebelum Ramadan",
+        "paragraphs": [
+          "Energi awal tahun masih segar, dan target baru bisa langsung dibahas bersama. Tantangannya ada di waktu: jendelanya praktis hanya Januari sampai awal Februari."
+        ],
+        "bullets": [
+          "Cocok untuk kelompok kecil sampai sedang dengan keputusan yang cepat.",
+          "Bandung sedang musim hujan, jadi Plan B indoor wajib ada.",
+          "Hindari hari-hari terakhir menjelang puasa, karena banyak karyawan ingin bersama keluarga atau pulang kampung."
+        ]
+      },
+      {
+        "heading": "Kalau digelar setelah Lebaran",
+        "paragraphs": [
+          "Persiapan jauh lebih leluasa, dan suasana saling memaafkan membuat acara terasa hangat. Beri jeda satu atau dua minggu setelah kantor buka lagi, supaya karyawan yang mudik atau memperpanjang cuti sudah kembali."
+        ],
+        "bullets": [
+          "Cocok untuk rombongan besar atau acara menginap.",
+          "Halal bihalal bisa jadi sesi pembuka, dilanjutkan aktivitas tim.",
+          "Venue tetap perlu dipesan sebelum Ramadan, karena perusahaan lain sering punya ide yang sama."
+        ]
+      },
+      {
+        "heading": "Bagaimana kalau pas Ramadan?",
+        "paragraphs": [
+          "Bisa, tapi formatnya berubah: mulai sore, aktivitas ringan, lalu buka bersama sebagai puncak acara. Ini pilihan yang baik kalau tujuannya kebersamaan, bukan tantangan fisik. Pastikan juga ada waktu dan tempat yang cukup untuk Maghrib dan Tarawih, serta jam pulang yang tidak terlalu larut."
+        ]
+      },
+      {
+        "heading": "Cara memutuskan dalam satu rapat",
+        "paragraphs": [],
+        "numbered": [
+          "Cek tujuan acara: kick-off, penyegaran, atau silaturahmi?",
+          "Cek status anggaran: sudah disetujui atau masih diajukan?",
+          "Hitung sisa minggu persiapan, lalu tanyakan ketersediaan venue di dua tanggal.",
+          "Tanyakan jadwal sibuk tiap divisi, terutama tim finance dan sales.",
+          "Kunci satu tanggal dan umumkan segera supaya karyawan bisa mengatur cuti."
+        ]
+      },
+      {
+        "paragraphs": [
+          "Masih bimbang? Kirim dua opsi tanggal dan perkiraan jumlah peserta. Kami bantu cek venue dan susun perbandingannya di proposal 24 jam."
+        ]
+      }
+    ],
+    internalLinks: [
+      {
+        "href": "/outing-kantor-bandung",
+        "label": "Outing Kantor Bandung",
+        "description": "Pilihan outing 1 hari atau menginap untuk awal tahun dan setelah Lebaran."
+      },
+      {
+        "href": "/employee-gathering-bandung",
+        "label": "Employee Gathering Bandung",
+        "description": "Gathering karyawan yang bisa digabung dengan halal bihalal."
+      }
+    ],
+    relatedSlugs: ["outing-kantor-ramah-muslim", "annual-kick-off-meeting-januari", "outing-kantor-hari-kerja-atau-akhir-pekan"],
+  },
+
+  "barang-bawaan-outing-kantor-bandung": {
+    slug: "barang-bawaan-outing-kantor-bandung",
+    title: "Barang Bawaan Outing Kantor ke Bandung: Apa Saja?",
+    excerpt: "Peserta selalu bertanya harus bawa apa. Ini daftar barang bawaan outing kantor ke Bandung yang bisa langsung disalin HR ke grup chat, lengkap dengan pembagian mana yang dibawa peserta dan mana yang disiapkan panitia.",
+    metaDescription: "Barang bawaan outing kantor ke Bandung: daftar siap salin untuk peserta, tambahan saat menginap atau outbound, dan perlengkapan yang disiapkan panitia.",
+    category: "Tanya Jawab",
+    tldr: [
+      "Barang bawaan outing kantor yang paling sering terlupa: jaket, obat pribadi, dan baju ganti.",
+      "Bedakan daftar untuk acara 1 hari, menginap, dan outbound supaya peserta tidak membawa terlalu banyak.",
+      "Panitia menyiapkan perlengkapan bersama, seperti air minum, P3K, dan jas hujan cadangan.",
+      "Kirim daftar beberapa hari sebelum acara, lalu ingatkan lagi sehari sebelum berangkat."
+    ],
+    heroImage: IMAGES.offroad3,
+    publishDate: "2026-12-30",
+    readTimeMin: 3,
+    author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
+    sections: [
+      {
+        "heading": "Jawaban singkat",
+        "paragraphs": [
+          "Barang bawaan outing kantor ke Bandung tidak perlu banyak: jaket, sepatu nyaman, baju ganti, obat pribadi, dan perlengkapan hujan. Sisanya tergantung apakah acaranya menginap dan seberapa aktif kegiatannya. Venue di dataran tinggi seperti Lembang dan Ciwidey lebih dingin daripada pusat kota, apalagi malam hari, jadi jaket sebaiknya tidak ditawar."
+        ]
+      },
+      {
+        "heading": "Daftar dasar untuk semua peserta",
+        "paragraphs": [
+          "Bagian ini bisa langsung disalin ke grup chat:"
+        ],
+        "bullets": [
+          "Kartu identitas dan ID card kantor.",
+          "Jaket atau sweater.",
+          "Sepatu tertutup yang nyaman dan tidak licin.",
+          "Satu set baju ganti dan kaos kaki cadangan.",
+          "Obat pribadi, termasuk obat antimabuk kalau perlu.",
+          "Payung lipat atau jas hujan tipis.",
+          "Botol minum, charger, dan power bank.",
+          "Tas kecil untuk dibawa selama kegiatan."
+        ]
+      },
+      {
+        "heading": "Tambahan kalau menginap atau ada outbound",
+        "paragraphs": [],
+        "bullets": [
+          "Menginap: baju tidur hangat, perlengkapan mandi, sandal, dan pakaian sesuai dress code malam.",
+          "Outbound: celana yang leluasa bergerak, handuk kecil, dan kantong plastik untuk baju basah.",
+          "Kegiatan air atau lumpur: baju ganti lengkap dan alas kaki yang boleh kotor.",
+          "Perlengkapan ibadah pribadi bagi yang membutuhkan."
+        ]
+      },
+      {
+        "heading": "Yang disiapkan panitia, bukan peserta",
+        "paragraphs": [
+          "Tanyakan ke vendor dan venue apa saja yang sudah tersedia, terutama handuk, perlengkapan mandi, dan sajadah. Panitia lalu tinggal menutup kekurangannya."
+        ],
+        "bullets": [
+          "Air minum dan snack perjalanan.",
+          "Kotak P3K dan daftar kontak darurat.",
+          "Jas hujan cadangan dan kantong sampah.",
+          "Label nama untuk koper kalau rombongannya besar."
+        ]
+      },
+      {
+        "heading": "Sebaiknya ditinggal di rumah",
+        "paragraphs": [
+          "Perhiasan mahal, uang tunai berlebihan, dan koper besar lebih sering merepotkan. Laptop juga tidak perlu dibawa, kecuali memang ada sesi kerja. Kalau ada, sampaikan di pengumuman supaya tidak ada yang salah persiapan."
+        ]
+      },
+      {
+        "heading": "Kapan daftarnya dikirim?",
+        "paragraphs": [
+          "Kirim sekitar satu minggu sebelum acara supaya peserta sempat membeli yang kurang, lalu ulangi versi singkatnya sehari sebelum berangkat. Sertakan juga titik kumpul dan jam berangkat.",
+          "Kalau outing Anda kami tangani, daftar bawaan bisa kami sesuaikan dengan venue dan aktivitasnya. Kirim brief acara Anda, proposalnya siap dalam 24 jam."
+        ]
+      }
+    ],
+    internalLinks: [
+      {
+        "href": "/outing-kantor-bandung",
+        "label": "Outing Kantor Bandung",
+        "description": "Outing 1 hari atau menginap, lengkap dengan info persiapan peserta."
+      },
+      {
+        "href": "/outbound-perusahaan-bandung",
+        "label": "Outbound Perusahaan Bandung",
+        "description": "Aktivitas outdoor dengan briefing perlengkapan sebelum hari H."
+      }
+    ],
+    relatedSlugs: ["outbound-perusahaan-checklist-keamanan", "transportasi-rombongan-jakarta-bandung", "pembagian-kamar-outing-kantor"],
+  },
+
+  "awarding-night-karyawan": {
+    slug: "awarding-night-karyawan",
+    title: "Awarding Night Karyawan: Ide Kategori & Alur Acara",
+    excerpt: "Malam penghargaan bisa jadi momen paling diingat dalam setahun, atau dua jam yang bikin peserta melirik jam. Ini ide kategori, cara memilih pemenang yang adil, dan alur acara yang menjaga energi ruangan.",
+    metaDescription: "Awarding night karyawan: ide kategori penghargaan, cara memilih pemenang yang adil, contoh alur acara malam, dan checklist teknis untuk panitia HR.",
+    category: "Program Design",
+    tldr: [
+      "Awarding night karyawan yang berkesan punya kategori yang relevan, kriteria yang jelas, dan acara yang tidak bertele-tele.",
+      "Campur kategori kinerja, perilaku, dan masa kerja supaya bukan hanya tim sales yang naik panggung.",
+      "Umumkan cara memilih pemenang sebelum nominasi dibuka — transparansi lebih penting daripada besarnya hadiah.",
+      "Bagi penghargaan ke beberapa blok pendek yang diselingi makan malam dan hiburan."
+    ],
+    heroImage: IMAGES.caseStudyLarge,
+    publishDate: "2026-12-31",
+    readTimeMin: 6,
+    author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
+    sections: [
+      {
+        "paragraphs": [
+          "Awarding night karyawan punya satu tugas sederhana: membuat orang merasa kerjanya dilihat. Tapi di lapangan, banyak malam penghargaan kehilangan tujuan itu. Kategorinya terlalu banyak, pemenangnya selalu dari divisi yang sama, atau acaranya terlalu panjang sampai penonton sibuk dengan ponselnya.",
+          "Kabar baiknya, memperbaikinya tidak selalu butuh anggaran besar. Yang lebih menentukan adalah kategori yang dipikirkan matang, proses yang bisa dipercaya, dan alur acara yang menghargai waktu semua orang."
+        ]
+      },
+      {
+        "heading": "Mulai dari pertanyaan: perilaku apa yang ingin dirayakan?",
+        "paragraphs": [
+          "Setiap penghargaan adalah pesan. Kalau yang naik panggung hanya penjual terbaik, pesannya jelas: di sini yang dihitung cuma angka. Kalau ada penghargaan untuk orang yang paling sering membantu divisi lain, pesannya jadi berbeda.",
+          "Jadi sebelum mengumpulkan ide nama kategori yang lucu, sepakati dengan pimpinan tiga sampai lima nilai yang ingin ditonjolkan tahun ini. Kategori tinggal mengikuti."
+        ]
+      },
+      {
+        "heading": "Ide kategori yang bisa dipakai",
+        "paragraphs": [
+          "Kategori kinerja — untuk hasil yang bisa diukur:"
+        ],
+        "bullets": [
+          "Pencapaian Terbaik Tahun Ini, per divisi supaya perbandingannya adil.",
+          "Proyek Terbaik, diberikan ke tim, bukan perorangan.",
+          "Pendatang Baru Terbaik, untuk karyawan yang baru bergabung tahun ini."
+        ]
+      },
+      {
+        "paragraphs": [
+          "Kategori perilaku dan budaya — untuk kontribusi yang sering tidak kelihatan di laporan:"
+        ],
+        "bullets": [
+          "Kolaborator Terbaik, dipilih oleh rekan dari divisi lain.",
+          "Pahlawan di Balik Layar, untuk peran pendukung yang jarang disorot.",
+          "Mentor Favorit, dipilih oleh anggota tim yang lebih junior.",
+          "Pemberi Solusi, untuk ide perbaikan yang benar-benar dijalankan."
+        ]
+      },
+      {
+        "paragraphs": [
+          "Kategori masa kerja dan kategori seru — untuk kehangatan suasana:"
+        ],
+        "bullets": [
+          "Penghargaan Masa Kerja, misalnya untuk kelipatan lima tahun.",
+          "Pembuka Obrolan Terbaik, Raja atau Ratu Karaoke, atau Penyelamat Rapat.",
+          "Tim Paling Kompak, dipilih lewat voting langsung di malam acara."
+        ],
+        "callout": {
+          "label": "Hati-hati dengan kategori lucu",
+          "text": "Hindari kategori yang menyinggung fisik, status pernikahan, kebiasaan terlambat, atau kehidupan pribadi. Tes sederhananya: apakah pemenangnya akan bangga bercerita ke keluarganya? Kalau ragu, ganti."
+        }
+      },
+      {
+        "heading": "Berapa jumlah kategori yang pas?",
+        "paragraphs": [
+          "Tidak ada angka baku, tapi hitungan waktunya mudah. Kalikan jumlah pemenang dengan waktu untuk memanggil nama, naik panggung, menerima trofi, dan berfoto. Kalau satu pemenang butuh sekitar dua menit, dua puluh pemenang sudah memakan empat puluh menit, belum termasuk sambutan dan hiburan.",
+          "Kalau penerima masa kerja jumlahnya banyak, panggil mereka per kelompok dan lakukan satu foto bersama. Simpan momen perorangan untuk kategori utama."
+        ]
+      },
+      {
+        "heading": "Cara memilih pemenang supaya terasa adil",
+        "paragraphs": [],
+        "numbered": [
+          "Tulis kriteria setiap kategori dalam satu atau dua kalimat yang bisa dipahami semua orang.",
+          "Umumkan kriteria, periode penilaian, dan cara pemilihan sebelum nominasi dibuka.",
+          "Buka nominasi untuk semua karyawan, dan minta satu contoh nyata sebagai alasan.",
+          "Bentuk panel kecil lintas divisi untuk menilai, bukan hanya satu atasan.",
+          "Minta anggota panel tidak menilai kategori yang calonnya berasal dari timnya sendiri.",
+          "Cek sebaran pemenang: apakah ada divisi, lokasi, atau level yang sama sekali tidak terwakili?",
+          "Rahasiakan hasilnya, tapi pastikan para pemenang hadir di malam acara."
+        ]
+      },
+      {
+        "heading": "Contoh alur awarding night",
+        "paragraphs": [
+          "Alur berikut cocok untuk malam puncak gathering menginap. Jamnya bisa digeser sesuai jadwal sore dan jam makan venue."
+        ],
+        "bullets": [
+          "18.30 — Registrasi, foto di area masuk, dan musik santai.",
+          "19.00 — Pembukaan oleh MC dan sambutan singkat pimpinan.",
+          "19.15 — Makan malam dibuka.",
+          "19.45 — Blok penghargaan 1: masa kerja dan kategori seru.",
+          "20.05 — Hiburan atau penampilan antardivisi.",
+          "20.25 — Blok penghargaan 2: kategori perilaku dan budaya.",
+          "20.45 — Games singkat atau doorprize.",
+          "21.00 — Blok penghargaan 3: kategori utama, ditutup foto semua pemenang.",
+          "21.20 — Penutupan, musik, dan waktu bebas."
+        ]
+      },
+      {
+        "heading": "Detail kecil yang membuatnya berkesan",
+        "paragraphs": [
+          "Bacakan alasannya, bukan hanya namanya. Satu kalimat seperti 'dia yang menemani tim gudang sampai malam saat sistem bermasalah' jauh lebih membekas daripada daftar jabatan. Minta alasan ini dari formulir nominasi, lalu serahkan ke MC sebagai naskah."
+        ],
+        "bullets": [
+          "Pastikan ejaan dan pelafalan nama pemenang sudah dicek langsung ke tim masing-masing.",
+          "Atur tempat duduk pemenang agar mudah menuju panggung.",
+          "Siapkan slide per kategori dan uji di layar venue sebelum acara dimulai.",
+          "Beri tanda pada trofi atau sertifikat sesuai urutan pemanggilan.",
+          "Tentukan titik foto dan satu orang yang mengarahkan pemenang turun panggung.",
+          "Siapkan rencana untuk pemenang yang berhalangan hadir, misalnya diwakili rekan satu tim."
+        ]
+      },
+      {
+        "heading": "Hadiahnya harus mahal?",
+        "paragraphs": [
+          "Tidak. Trofi atau sertifikat yang dibuat rapi, ditambah alasan yang tulus, sudah berarti. Kalau ada anggaran lebih, tambahkan sesuatu yang bisa dinikmati, seperti voucher atau waktu libur tambahan yang sudah disetujui HR. Kalau hadiahnya uang atau barang bernilai besar, tanyakan perlakuan pajaknya ke tim finance lebih dulu."
+        ]
+      },
+      {
+        "heading": "Kesalahan yang sering bikin suasana turun",
+        "paragraphs": [],
+        "bullets": [
+          "Semua penghargaan ditumpuk di akhir acara, saat peserta sudah lelah dan mulai kembali ke kamar.",
+          "Sambutan terlalu panjang sebelum makan malam dibuka.",
+          "Pemenang dipanggil tanpa penjelasan, sehingga penonton tidak tahu apa yang sedang dirayakan.",
+          "Kategori dibuat mendadak supaya semua orang kebagian, sampai penghargaannya kehilangan arti.",
+          "Tidak ada gladi singkat antara MC, operator layar, dan panitia pembawa trofi."
+        ]
+      },
+      {
+        "heading": "Butuh panggung seperti apa?",
+        "paragraphs": [
+          "Untuk kelompok kecil, ruang makan villa dengan sound system yang jelas dan sudut foto yang rapi sudah cukup. Untuk rombongan besar, Anda butuh panggung, layar, dan pencahayaan supaya barisan belakang tetap merasa ikut. Di struktur harga kami, segmen awarding dengan panggung dan lighting mulai termasuk di tier Elevated.",
+          "Kalau Anda sedang menyiapkan malam penghargaan di Bandung, kirim jumlah peserta, perkiraan jumlah pemenang, dan tanggalnya. Kami susun alur acara, kebutuhan teknis, dan pilihan venue dalam proposal 24 jam."
+        ]
+      }
+    ],
+    internalLinks: [
+      {
+        "href": "/corporate-gathering-bandung",
+        "label": "Corporate Gathering Bandung",
+        "description": "Gathering tahunan dengan malam penghargaan sebagai puncak acara."
+      },
+      {
+        "href": "/employee-gathering-bandung",
+        "label": "Employee Gathering Bandung",
+        "description": "Gathering karyawan untuk apresiasi yang lebih akrab."
+      },
+      {
+        "href": "/annual-meeting-organizer",
+        "label": "Annual Meeting Organizer",
+        "description": "Rapat tahunan dan malam penghargaan dalam satu rangkaian."
+      }
+    ],
+    relatedSlugs: ["mc-outing-kantor-vendor-atau-internal", "doorprize-outing-kantor", "dokumentasi-event-kantor-employer-branding"],
+  },
+
+  "contoh-undangan-outing-kantor": {
+    slug: "contoh-undangan-outing-kantor",
+    title: "Contoh Undangan Outing Kantor untuk Karyawan",
+    excerpt: "Undangan yang jelas mengurangi pertanyaan berulang di grup chat. Ini isi yang wajib ada, contoh undangan outing kantor siap salin untuk WhatsApp dan email, serta waktu yang pas untuk mengirimnya.",
+    metaDescription: "Contoh undangan outing kantor siap salin untuk WhatsApp dan email, lengkap dengan info yang wajib ada dan waktu kirim supaya karyawan cepat konfirmasi.",
+    category: "Tanya Jawab",
+    tldr: [
+      "Contoh undangan outing kantor yang baik menjawab lima hal: kapan, di mana, untuk apa, biaya siapa, dan harus konfirmasi ke mana.",
+      "Cukup satu layar ponsel; detail rundown dan barang bawaan menyusul.",
+      "Cantumkan batas konfirmasi dan satu nama kontak.",
+      "Kirim tiga kali: ajakan awal, pengingat konfirmasi, dan info final."
+    ],
+    heroImage: IMAGES.packageGlamping,
+    publishDate: "2027-01-01",
+    readTimeMin: 3,
+    author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
+    sections: [
+      {
+        "heading": "Jawaban singkat",
+        "paragraphs": [
+          "Undangan outing kantor tidak perlu desain rumit. Yang penting, setelah membacanya karyawan tahu kapan harus mengosongkan jadwal, apa yang ditanggung perusahaan, dan cara konfirmasi. Contoh undangan outing kantor di bawah ini bisa Anda salin, lalu ganti bagian dalam kurung siku."
+        ]
+      },
+      {
+        "heading": "Info yang wajib ada",
+        "paragraphs": [],
+        "bullets": [
+          "Tanggal, jam kumpul, dan perkiraan jam pulang.",
+          "Lokasi acara dan titik kumpul.",
+          "Tujuan acara dalam satu kalimat.",
+          "Apa yang ditanggung perusahaan, dan apa yang tidak.",
+          "Batas konfirmasi, tautan formulir, dan nama kontak."
+        ]
+      },
+      {
+        "heading": "Contoh untuk grup WhatsApp",
+        "paragraphs": [
+          "Halo semuanya! Tahun ini kita outing bareng ke [lokasi], [hari, tanggal].",
+          "Kumpul di [titik kumpul] jam [jam], perkiraan sampai kembali jam [jam]. Transportasi, makan, dan kegiatan ditanggung perusahaan.",
+          "Mohon isi formulir ini paling lambat [tanggal]: [tautan]. Di sana ada kolom untuk ukuran kaos, pantangan makanan, dan kondisi kesehatan yang perlu kami tahu.",
+          "Ada pertanyaan? Hubungi [nama] di [nomor]. Sampai ketemu!"
+        ]
+      },
+      {
+        "heading": "Contoh untuk email resmi",
+        "paragraphs": [
+          "Subjek: Undangan Outing [Nama Perusahaan] — [tanggal]",
+          "Rekan-rekan, sebagai apresiasi atas kerja keras kita bersama, perusahaan mengadakan outing pada [hari, tanggal] di [lokasi]. Acara ini menjadi waktu untuk [tujuan acara].",
+          "Mohon konfirmasi kehadiran melalui [tautan] sebelum [tanggal]. Bagi yang berhalangan atau membutuhkan pengaturan khusus, silakan hubungi [nama kontak] secara pribadi. Rundown dan daftar barang bawaan akan kami kirim satu minggu sebelum acara."
+        ]
+      },
+      {
+        "heading": "Kapan dikirim?",
+        "paragraphs": [],
+        "numbered": [
+          "Ajakan awal: segera setelah tanggal dan venue terkunci, supaya karyawan bisa mengatur jadwal.",
+          "Pengingat: beberapa hari sebelum batas konfirmasi, cukup ke yang belum mengisi.",
+          "Info final: sekitar satu minggu sebelum acara, berisi rundown ringkas, titik kumpul, dan barang bawaan."
+        ]
+      },
+      {
+        "heading": "Kesalahan yang bikin sepi konfirmasi",
+        "paragraphs": [],
+        "bullets": [
+          "Tidak menyebut siapa yang membayar.",
+          "Nada yang terasa mengancam, misalnya 'wajib hadir tanpa alasan'.",
+          "Meminta data kesehatan di grup terbuka. Pakai formulir yang hanya bisa dilihat panitia."
+        ]
+      },
+      {
+        "paragraphs": [
+          "Belum punya tanggal dan venue untuk ditulis di undangan? Kirim perkiraan jumlah peserta dan bulan incaran Anda, kami siapkan pilihannya dalam proposal 24 jam."
+        ]
+      }
+    ],
+    internalLinks: [
+      {
+        "href": "/outing-kantor-bandung",
+        "label": "Outing Kantor Bandung",
+        "description": "Pilihan venue dan format outing yang siap diumumkan ke tim."
+      },
+      {
+        "href": "/proposal/request",
+        "label": "Request Proposal",
+        "description": "Kirim brief singkat, proposal custom dalam 24 jam."
+      }
+    ],
+    relatedSlugs: ["barang-bawaan-outing-kantor-bandung", "karyawan-tidak-mau-ikut-outing-kantor", "panitia-internal-outing-kantor"],
+  },
+
   "team-building-tim-hybrid-remote": {
     slug: "team-building-tim-hybrid-remote",
     title: "Team Building Tim Hybrid & Remote: Format yang Pas",
@@ -2110,6 +2669,7 @@ const INSIGHTS: Record<string, Insight> = {
     ],
     heroImage: IMAGES.packageAnnualGathering,
     publishDate: "2026-05-20",
+    updatedDate: "2027-01-02",
     readTimeMin: 8,
     author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
     sections: [
@@ -2149,14 +2709,14 @@ const INSIGHTS: Record<string, Insight> = {
         ],
         callout: {
           label: "Decision Matrix",
-          text: "Format hybrid juga exist: gathering 2D1N di mana Day 1 adalah program outing bonding, Day 2 adalah gathering ceremony formal. Format ini sweet spot untuk perusahaan yang mau maximize kedua objective — tapi budget-nya 20–30% lebih tinggi dari salah satu format saja.",
+          text: "Format hybrid juga exist: gathering 2D1N di mana siang Day 1 diisi program outing bonding, lalu malamnya ceremony formal dan awarding. Format ini sweet spot untuk perusahaan yang mau maximize kedua objective — tapi budget-nya lebih tinggi daripada outing biasa karena ada dua kebutuhan produksi sekaligus.",
         },
       },
       {
         heading: "Kapan harus hybrid?",
         paragraphs: [
-          "Format hybrid gathering + outing optimal kalau: (1) Anda punya agenda ceremonial SEKALIGUS ingin bonding yang deep — tidak mau sacrifice salah satunya. (2) Budget Rp 4–6 jt/pax dan 150+ pax — skala yang support dua hari program penuh. (3) Timeline persiapan 10+ minggu — hybrid butuh koordinasi lebih kompleks.",
-          "Contoh timeline hybrid 2D1N: Day 1 arrival siang, team building / outing activities sore + malam casual dinner. Day 2 pagi team activity ringan, siangnya ceremony + lunch, malam gala dinner + awarding. Ini format yang paling banyak kami deliver untuk perusahaan skala menengah ke atas.",
+          "Format hybrid gathering + outing optimal kalau: (1) Anda punya agenda ceremonial SEKALIGUS ingin bonding yang deep — tidak mau sacrifice salah satunya. (2) Budget Rp 4–7 jt/pax dan 150+ pax — skala yang support dua hari program penuh. (3) Timeline persiapan 10+ minggu — hybrid butuh koordinasi lebih kompleks.",
+          "Contoh timeline hybrid 2D1N: Day 1 tiba pagi menjelang siang, team building atau outing activities sampai sore, lalu gala dinner + awarding di malam hari. Day 2 pagi aktivitas ringan, company update singkat, makan siang, lalu pulang. Awarding sengaja ditaruh di malam pertama karena di Day 2 peserta sudah bersiap check-out.",
         ],
       },
       {
@@ -2168,11 +2728,51 @@ const INSIGHTS: Record<string, Insight> = {
         ],
       },
       {
-        heading: "Budget realistis per format 2026",
+        heading: "Budget realistis per format",
         paragraphs: [
           "Outing kantor Bandung: Half-day Rp 1,2–2 jt/pax, 1 hari penuh Rp 1,5–2,5 jt/pax, 2D1N Rp 2,5–5 jt/pax.",
-          "Corporate gathering Bandung: 2D1N hotel bintang 4–5 Rp 3,5–6 jt/pax. 3D2N premium Rp 5–8 jt/pax. Penambahan elemen (live band, dekorasi custom, awarding trophy premium) bisa tambah Rp 500–1 jt/pax.",
+          "Corporate gathering Bandung: 2D1N hotel bintang 4–5 Rp 3,5–6 jt/pax. 3D2N premium Rp 5–8 jt/pax. Penambahan elemen (live band, dekorasi custom, awarding trophy premium) bisa tambah Rp 500 ribu–1 jt/pax.",
           "Format hybrid: 2D1N outing + ceremony Rp 4–7 jt/pax, 3D2N hybrid premium Rp 6–9 jt/pax.",
+        ],
+      },
+      {
+        heading: "Contoh: tiga situasi, tiga pilihan",
+        paragraphs: [
+          "Supaya lebih kebayang, ini tiga situasi umum (ilustrasi, bukan klien tertentu) dan format yang kami sarankan:",
+        ],
+        bullets: [
+          "Satu divisi berisi 40 orang baru menyelesaikan proyek panjang dan butuh jeda. Tidak ada pengumuman resmi. → Outing 1 hari atau 2D1N di villa.",
+          "Perusahaan 200 orang ingin menyampaikan arah tahun depan dan memberi penghargaan masa kerja. → Gathering di hotel atau resort dengan ballroom.",
+          "Perusahaan 150 orang dari beberapa cabang jarang bertemu, tapi direksi juga ingin ada malam penghargaan. → Hybrid 2D1N: bonding di siang hari, awarding di malam hari.",
+        ],
+      },
+      {
+        heading: "Checklist brief sebelum menghubungi vendor",
+        paragraphs: [
+          "Apa pun formatnya, proposal akan jauh lebih akurat kalau informasi ini sudah ada:",
+        ],
+        numbered: [
+          "Satu kalimat tujuan acara yang sudah disetujui pimpinan.",
+          "Daftar sesi yang wajib ada, misalnya sambutan direksi atau awarding.",
+          "Perkiraan jumlah peserta dan kota asal mereka.",
+          "Dua pilihan tanggal dan durasi yang memungkinkan.",
+          "Rentang budget per orang, termasuk apakah transportasi sudah dihitung.",
+          "Nama satu orang yang berhak mengambil keputusan akhir.",
+        ],
+      },
+      {
+        heading: "Pertanyaan yang sering muncul",
+        paragraphs: [],
+        bullets: [
+          "Apakah gathering harus menginap? Tidak. Gathering satu hari tetap bisa jalan kalau agendanya ringkas. Menginap lebih pas kalau ada malam penghargaan atau peserta datang dari luar kota.",
+          "Bolehkah ada awarding kecil di acara outing? Boleh. Beberapa penghargaan santai saat makan malam tidak mengubah outing jadi gathering. Yang mengubahnya adalah kebutuhan panggung, layar, dan susunan acara resmi.",
+          "Apa bedanya employee gathering dan corporate gathering? Employee gathering berfokus pada karyawan dan suasananya lebih akrab. Corporate gathering biasanya lebih seremonial dan bisa melibatkan mitra atau tamu perusahaan.",
+          "Bagaimana kalau direksi dan karyawan ingin format berbeda? Kembali ke tujuan acaranya. Kalau keduanya sama penting, pakai format hybrid dan pisahkan sesi formal dari sesi santai dengan jelas di rundown.",
+        ],
+      },
+      {
+        paragraphs: [
+          "Masih ragu memilih antara corporate gathering dan outing kantor? Kirim tujuan acara, jumlah peserta, dan perkiraan budget. Kami bantu bandingkan kedua formatnya dalam proposal 24 jam.",
         ],
       },
     ],
@@ -2181,7 +2781,7 @@ const INSIGHTS: Record<string, Insight> = {
       { href: "/outing-kantor-bandung", label: "Outing Kantor Bandung", description: "Outing kantor 1–2 hari: villa, resort, outdoor Bandung area." },
       { href: "/employee-gathering-bandung", label: "Employee Gathering Bandung", description: "Gathering karyawan yang lebih intimate — departemen atau cross-team." },
     ],
-    relatedSlugs: ["bandung-outing-tier-system", "biaya-team-building-bandung", "cara-pilih-venue-corporate-gathering-bandung"],
+    relatedSlugs: ["cara-pilih-venue-corporate-gathering-bandung", "raker-dan-outing-kantor-digabung", "biaya-team-building-bandung"],
     howTo: {
       name: "Cara Memutuskan Antara Corporate Gathering atau Outing Kantor",
       description: "4 pertanyaan untuk menentukan format event perusahaan yang tepat — gathering formal atau outing informal.",
