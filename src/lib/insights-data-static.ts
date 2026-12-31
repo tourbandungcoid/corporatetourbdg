@@ -2316,13 +2316,14 @@ const INSIGHTS: Record<string, Insight> = {
       "Panduan executive offsite: format sesi, budget Rp 5–15 jt/pax, venue terbaik di Bandung, dan cara membuat sesi C-level menghasilkan keputusan.",
     category: "Executive Events",
     tldr: [
-      "Executive offsite yang efektif bukan sekadar rapat di luar kota — ada metodologi design yang memastikan strategic alignment dan keputusan konkret keluar dari sesi tersebut.",
-      "Budget realistic: Rp 5–9 jt/pax untuk 2D1N, Rp 7–15 jt/pax untuk 2D1N bespoke dengan strategy consultant.",
+      "Executive offsite yang efektif bukan sekadar rapat di luar kota — ada agenda, fasilitasi, dan tindak lanjutnya dirancang supaya sesi itu berakhir dengan keputusan konkret.",
+      "Kisaran budget 2D1N: Rp 5–9 jt/pax tanpa fasilitator eksternal, Rp 9–15 jt/pax dengan fasilitator strategi.",
       "Sweet spot peserta: 8–25 orang. Lebih kecil lebih baik — setiap eksekutif harus punya voice yang bermakna.",
       "5 output yang wajib ada: clarity on top 3 strategic priorities, assigned accountability, 90-day commitment, follow-up mechanism, dan documented decisions.",
     ],
-    heroImage: IMAGES.heroMain,
+    heroImage: IMAGES.caseStudyExecutive,
     publishDate: "2026-06-03",
+    updatedDate: "2027-01-09",
     readTimeMin: 9,
     author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
     sections: [
@@ -2335,18 +2336,14 @@ const INSIGHTS: Record<string, Insight> = {
       {
         heading: "Apa yang Membuat Executive Offsite Berbeda dari Meeting Biasa?",
         paragraphs: [
-          "Tiga faktor yang secara empiris meningkatkan kualitas strategic decision dalam setting offsite vs in-office meeting: environment novelty (otak yang distimulasi lingkungan baru memproses informasi berbeda), reduced hierarchy (keluar dari gedung kantor secara psikologis meratakan hierarki), dan time investment (blokir 2 hari menandakan bahwa agenda ini serius).",
+          "Ada tiga hal yang membuat diskusi di luar kantor terasa berbeda: suasana baru (jauh dari meja kerja dan rapat lain yang menunggu), hierarki yang lebih cair (orang lebih leluasa bicara di luar ruang rapat direksi), dan komitmen waktu (memblokir 2 hari menandakan bahwa agenda ini serius).",
           "Tapi ketiganya hanya aktif kalau offsite didesain dengan benar. Venue mewah tanpa agenda yang terstruktur hanya menghasilkan bonding tanpa clarity. Agenda padat tanpa waktu untuk percakapan informal kehilangan insight yang sering muncul di luar sesi formal.",
         ],
-        callout: {
-          label: "Research finding",
-          text: "MIT Sloan study (2023): leadership teams yang melakukan structured annual offsite dengan external facilitator menghasilkan 2.3× lebih banyak strategic decisions yang terimplementasi dalam 6 bulan dibanding yang tidak.",
-        },
       },
       {
         heading: "Format Executive Offsite yang Kami Rekomendasikan",
         paragraphs: [
-          "Berdasarkan 50+ executive offsite yang kami fasilitasi, format berikut konsisten menghasilkan output terbaik:",
+          "Untuk executive offsite 2 hari 1 malam, ini kerangka yang kami sarankan. Sesuaikan durasinya dengan jumlah keputusan yang harus diambil:",
         ],
         numbered: [
           "Pre-work (2 minggu sebelum): setiap peserta submit 1-page strategic brief — 3 prioritas utama mereka dan 1 keputusan yang perlu team alignment. Fasilitator synthesize jadi pre-read material.",
@@ -2378,7 +2375,7 @@ const INSIGHTS: Record<string, Insight> = {
         ],
         bullets: [
           "Pangalengan area — paling remote dan quiet di Jawa Barat. Perkebunan teh dengan private villa. Cocok untuk refleksi strategis mendalam.",
-          "Lembang hillside private villas — accessible (2–2.5 jam dari Jakarta), privacy tinggi, scenic. Banyak villa dengan dedicated meeting space.",
+          "Lembang hillside private villas — lebih mudah dijangkau dari Jakarta dibanding Pangalengan, privacy tinggi, scenic. Waktu tempuh sangat tergantung lalu lintas, jadi hindari jam padat akhir pekan. Banyak villa dengan dedicated meeting space.",
           "Ciwidey — natural setting, fresh air, cocok untuk full-day working session yang butuh 'fresh eyes'.",
           "Bandung kota boutique hotel — untuk offsite yang butuh urban accessibility (tamu internasional, COO dari luar kota). Pilih hotel butik bukan chain besar untuk atmosphere yang lebih private.",
         ],
@@ -2396,13 +2393,53 @@ const INSIGHTS: Record<string, Insight> = {
           "Follow-up Mechanism — jadwal 30-day check-in yang sudah dimasukkan ke kalender sebelum offsite selesai. Accountability tidak terjadi otomatis.",
         ],
       },
+      {
+        heading: "Kapan offsite belum perlu diadakan?",
+        paragraphs: [
+          "Kadang jawaban paling jujur adalah: belum sekarang. Tunda dulu kalau salah satu dari kondisi ini masih berlaku:",
+        ],
+        bullets: [
+          "Keputusannya sudah dibuat dan offsite hanya dipakai untuk mengumumkan. Cukup adakan rapat singkat yang jelas.",
+          "Orang yang memegang keputusan tidak bisa hadir penuh. Lebih baik geser tanggal daripada mengulang diskusi.",
+          "Data dasarnya belum siap. Tanpa angka yang disepakati, sesi strategi mudah berubah jadi debat soal data siapa yang benar.",
+          "Ada konflik pribadi yang belum dibicarakan. Selesaikan dulu lewat percakapan terpisah, jangan di depan seluruh tim direksi.",
+        ],
+      },
+      {
+        heading: "Checklist kerahasiaan sebelum berangkat",
+        paragraphs: [
+          "Offsite direksi sering membahas hal yang belum boleh keluar ruangan: perubahan struktur, rencana akuisisi, atau angka kinerja. Pastikan hal ini beres sebelum hari H:",
+        ],
+        numbered: [
+          "Minta venue tidak memasang nama perusahaan atau judul acara di papan informasi.",
+          "Pastikan ruang rapat tidak berdinding tipis atau bersebelahan dengan acara lain.",
+          "Sepakati NDA dengan vendor, fasilitator, dan kru yang masuk ke ruangan.",
+          "Tentukan sesi mana yang boleh difoto dan mana yang tidak.",
+          "Tunjuk satu orang untuk mengumpulkan catatan, kertas flipchart, dan file presentasi setelah selesai.",
+        ],
+      },
+      {
+        heading: "FAQ executive offsite perusahaan",
+        paragraphs: [
+          "Berapa hari yang ideal? — Satu hari cukup kalau hanya ada satu keputusan besar. Untuk rencana tahunan, 2 hari 1 malam memberi waktu untuk berpikir ulang sebelum berkomitmen.",
+          "Apakah perlu fasilitator dari luar? — Tidak selalu. Fasilitator eksternal paling terasa manfaatnya kalau CEO ingin ikut berdiskusi penuh, atau kalau ada topik sensitif yang butuh pihak netral.",
+          "Boleh ditambah aktivitas santai? — Boleh, asal tidak memakan waktu sesi utama. Jalan pagi di kebun teh atau makan malam panjang biasanya lebih cocok daripada games kompetitif.",
+          "Apa bedanya dengan leadership retreat? — Executive offsite berfokus pada keputusan perusahaan. Leadership retreat berfokus pada pengembangan para pemimpinnya.",
+          "Kapan waktu yang tepat di 2027? — Hindari pekan libur Idulfitri di bulan Maret dan masa tutup buku. Kalau hasilnya dipakai untuk menyusun rencana 2028, jadwalkan sebelum proses budgeting dimulai.",
+        ],
+      },
+      {
+        paragraphs: [
+          "Sedang menyiapkan executive offsite? Ceritakan jumlah peserta dan keputusan yang ingin dihasilkan. Kami siapkan opsi venue privat di Bandung dan sekitarnya, lengkap dengan proposal dalam 24 jam.",
+        ],
+      },
     ],
     internalLinks: [
       { href: "/executive-offsite-bandung", label: "Executive Offsite Bandung", description: "Paket executive offsite dengan venue premium di Bandung." },
       { href: "/leadership-retreat-jawa-barat", label: "Leadership Retreat Jawa Barat", description: "Format retreat untuk leadership development." },
       { href: "/methodology", label: "Methodology Kami", description: "5-Pillar framework yang kami terapkan di setiap executive session." },
     ],
-    relatedSlugs: ["5-pillar-corporate-outing-design", "post-merger-cultural-bonding"],
+    relatedSlugs: ["leadership-retreat-format-sesi", "5-pillar-corporate-outing-design", "post-merger-cultural-bonding"],
   },
 
   "corporate-event-timeline-planning-checklist": {
@@ -2571,6 +2608,531 @@ const INSIGHTS: Record<string, Insight> = {
     ],
     relatedSlugs: ["contoh-rundown-outing-kantor-1-hari", "berapa-dp-outing-kantor", "cara-memilih-vendor-corporate-event-bandung"],
   },
+  "kalender-event-kantor-2027": {
+    slug: "kalender-event-kantor-2027",
+    title: "Kalender Event Kantor 2027: Cara Susun Rencana Setahun",
+    excerpt: "Daripada tiap acara dikejar mendadak, susun kalender event kantor 2027 dari sekarang. Ini cara memilih acara yang benar-benar perlu, menghindari tanggal rawan, dan membagi budget setahun.",
+    metaDescription: "Cara menyusun kalender event kantor 2027: tanggal libur yang perlu dicek, contoh rencana per kuartal, cara membagi budget, dan checklist untuk HR dan GA.",
+    category: "Planning Guide",
+    tldr: [
+      "Kalender event kantor 2027 sebaiknya dimulai dari tujuan tim, bukan dari daftar acara tahun lalu.",
+      "Kuartal pertama pendek: Ramadan diperkirakan mulai sekitar 8 Februari dan libur Idulfitri ada di pertengahan Maret.",
+      "Pilih satu acara utama setahun, lalu lengkapi dengan acara kecil yang lebih ringan di budget dan tenaga panitia.",
+      "Kunci tanggal acara utama dan ajukan budget setahun sekaligus, supaya tidak mengulang approval dari nol setiap kali."
+    ],
+    heroImage: IMAGES.packageAnnualGathering,
+    publishDate: "2027-01-04",
+    readTimeMin: 6,
+    author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
+    sections: [
+      {
+        "paragraphs": [
+          "Kalender event kantor 2027 mungkin belum ada di daftar kerja Anda minggu ini. Wajar, kantor baru buka lagi dan inbox masih penuh. Tapi justru sekarang waktu yang enak untuk menyusunnya: budget tahun ini masih segar, target tim baru dibahas, dan kebanyakan tanggal masih kosong.",
+          "Tanpa kalender, polanya biasanya berulang. Direksi minta outing di bulan September, HR mencari venue di bulan yang sama, lalu tanggalnya bentrok dengan tutup buku. Dengan satu halaman rencana, sebagian besar drama itu bisa dihindari. Ini cara menyusunnya, tanpa harus jadi dokumen puluhan halaman."
+        ]
+      },
+      {
+        "heading": "Mulai dari kebutuhan tim, bukan daftar acara lama",
+        "paragraphs": [
+          "Godaan terbesarnya adalah menyalin daftar tahun lalu dan mengganti angka tahunnya. Sebelum itu, ajak dua atau tiga kepala divisi ngobrol sebentar dan tanyakan apa yang paling dibutuhkan timnya tahun ini."
+        ],
+        "bullets": [
+          "Banyak orang baru? Tim butuh acara yang bikin saling kenal, seperti team building satu hari.",
+          "Target atau struktur berubah? Prioritaskan kick-off atau sesi kerja bersama di luar kantor.",
+          "Habis melewati periode berat? Acara apresiasi yang santai lebih tepat daripada games kompetitif.",
+          "Jajaran pimpinan belum satu suara? Mulai dari retreat kecil sebelum mengumpulkan semua karyawan."
+        ],
+        "callout": {
+          "label": "Tes sederhana",
+          "text": "Tulis satu kalimat tujuan untuk setiap acara. Kalau kalimatnya cuma 'karena tiap tahun ada', acara itu boleh digabung, dikecilkan, atau dilewati."
+        }
+      },
+      {
+        "heading": "Tandai tanggal rawan di 2027",
+        "paragraphs": [
+          "Langkah berikutnya adalah menandai tanggal yang sebaiknya dihindari, atau justru dimanfaatkan. Berdasarkan SKB 3 Menteri tentang libur nasional dan cuti bersama 2027, ini yang paling berpengaruh untuk acara kantor:"
+        ],
+        "bullets": [
+          "5–7 Februari: akhir pekan panjang Imlek. Cuti bersama hari Jumat, libur nasional hari Sabtu.",
+          "Februari sampai awal Maret: Ramadan. Muhammadiyah menetapkan awal puasa 8 Februari, sedangkan penetapan pemerintah menunggu sidang isbat.",
+          "8–15 Maret: Nyepi, libur Idulfitri 10–11 Maret, dan cuti bersamanya. Jalan dan tempat wisata ramai, banyak karyawan mudik.",
+          "25–28 Maret: akhir pekan panjang Wafat Yesus Kristus dan Paskah.",
+          "17–20 Mei: Iduladha, Waisak, dan cuti bersama yang berurutan dari Senin sampai Kamis.",
+          "24–26 Desember: Natal, bertepatan dengan musim gathering akhir tahun."
+        ]
+      },
+      {
+        "paragraphs": [
+          "Tambahkan juga tanggal internal: tutup buku, audit, peluncuran produk, dan musim puncak penjualan. Tanggal seperti ini tidak ada di kalender nasional, tapi paling sering membuat setengah peserta batal ikut."
+        ]
+      },
+      {
+        "heading": "Contoh kalender event kantor per kuartal",
+        "paragraphs": [
+          "Contoh di bawah ini bisa jadi titik awal. Anda tidak perlu mengambil semuanya. Untuk banyak kantor, satu acara utama ditambah satu atau dua acara kecil sudah cukup."
+        ],
+        "numbered": [
+          "Januari–Maret: kick-off di bulan Januari, lalu buka puasa bersama saat Ramadan. Hindari acara fisik yang berat menjelang dan selama puasa.",
+          "April–Juni: halal bihalal di awal April, lalu team building atau outing per divisi. Musim hujan di Bandung biasanya mulai mereda di periode ini, jadi aktivitas outdoor lebih leluasa, tetap dengan rencana cadangan.",
+          "Juli–September: waktu yang nyaman untuk acara utama, misalnya outing seluruh karyawan atau family day. Cek jadwal libur sekolah, karena venue dan jalan ke Lembang lebih padat di masa itu.",
+          "Oktober–Desember: retreat pimpinan untuk membahas rencana tahun berikutnya, lalu gathering dan malam penghargaan akhir tahun. Venue cepat terisi, jadi pesan lebih awal."
+        ]
+      },
+      {
+        "heading": "Bagi budget: satu acara utama, sisanya ringan",
+        "paragraphs": [
+          "Budget setahun lebih mudah disetujui kalau terlihat prioritasnya. Tentukan dulu satu acara utama, lalu sisanya mengikuti. Sebagai gambaran dari halaman harga kami, acara satu hari di tier Foundation ada di kisaran Rp 1,5–2,5 juta per orang, sedangkan gathering 2 hari 1 malam di tier Elevated ada di kisaran Rp 2,5–4,5 juta per orang, belum termasuk PPN.",
+          "Tidak semua acara harus keluar kota. Halal bihalal di kantor atau games indoor satu sore juga bisa hangat kalau dirancang dengan niat. Simpan tenaga dan biaya terbesar untuk momen yang paling ingin diingat tim."
+        ],
+        "bullets": [
+          "Tulis perkiraan jumlah peserta per acara, bukan hanya total karyawan.",
+          "Pisahkan biaya tetap seperti venue dan produksi dari biaya per orang seperti makan dan kaos.",
+          "Sisakan dana cadangan untuk perubahan jumlah peserta atau cuaca.",
+          "Catat kapan DP dan pelunasan jatuh tempo, supaya tim finance bisa menyiapkan arus kasnya."
+        ]
+      },
+      {
+        "heading": "Kapan harus mulai memesan?",
+        "paragraphs": [
+          "Hitung mundur dari tanggal acara. Patokan yang kami pakai: 6–8 minggu untuk outing satu hari di bawah 100 orang, 8–12 minggu untuk gathering menginap, dan 12–16 minggu untuk acara besar dengan panggung. Kalau tanggalnya jatuh di musim ramai, tambahkan 2–4 minggu.",
+          "Artinya, gathering menginap di pertengahan Juli sebaiknya sudah mulai dibahas dengan vendor paling lambat di bulan April atau Mei. Masukkan tanggal mulai persiapan ini ke kalender yang sama, bukan hanya tanggal acaranya."
+        ]
+      },
+      {
+        "heading": "Checklist: selesai dalam satu rapat",
+        "paragraphs": [
+          "Siapkan kalender kosong, daftar libur nasional, dan perwakilan HR, GA, serta finance. Lalu kerjakan berurutan:"
+        ],
+        "numbered": [
+          "Tandai libur nasional, cuti bersama, dan masa sibuk tiap divisi.",
+          "Pilih satu acara utama beserta tujuan satu kalimatnya.",
+          "Tambahkan maksimal tiga acara pendukung yang lebih ringan.",
+          "Beri dua opsi tanggal untuk acara utama, jangan hanya satu.",
+          "Isi perkiraan peserta dan kisaran budget per acara.",
+          "Tunjuk satu penanggung jawab untuk setiap acara.",
+          "Ajukan semuanya sebagai satu paket ke direksi, lalu umumkan tanggal yang sudah disetujui."
+        ]
+      },
+      {
+        "heading": "Tinjau ulang setiap kuartal",
+        "paragraphs": [
+          "Kalender ini bukan kontrak mati. Luangkan setengah jam di akhir setiap kuartal untuk mengecek tiga hal: acara mana yang berjalan baik, apa yang berubah di tim, dan apakah acara berikutnya masih relevan. Kalau ada yang perlu digeser, lebih baik diputuskan sebelum DP dibayar.",
+          "Sudah punya bayangan acara utamanya? Kirim perkiraan bulan, jumlah peserta, dan tujuannya. Kami bantu cek opsi venue di Bandung dan menyusun proposalnya dalam 24 jam, jadi satu kotak terbesar di kalender Anda langsung terisi."
+        ]
+      }
+    ],
+    internalLinks: [
+      {
+        "href": "/corporate-event-bandung",
+        "label": "Corporate Event Bandung",
+        "description": "Pilihan format acara kantor untuk mengisi kalender setahun."
+      },
+      {
+        "href": "/employee-gathering-bandung",
+        "label": "Employee Gathering Bandung",
+        "description": "Kandidat kuat untuk acara utama seluruh karyawan."
+      },
+      {
+        "href": "/pricing",
+        "label": "Pricing Transparan",
+        "description": "Kisaran harga per tier untuk menyusun budget tahunan."
+      }
+    ],
+    relatedSlugs: ["corporate-event-timeline-planning-checklist", "annual-kick-off-meeting-januari", "outing-kantor-hari-kerja-atau-akhir-pekan"],
+  },
+
+  "hotel-atau-villa-outing-kantor": {
+    slug: "hotel-atau-villa-outing-kantor",
+    title: "Outing Kantor Menginap: Pilih Hotel atau Villa?",
+    excerpt: "Hotel lebih praktis, villa lebih akrab. Tapi untuk outing kantor menginap, jawabannya tergantung jumlah peserta, agenda, dan seberapa banyak yang mau diurus panitia.",
+    metaDescription: "Hotel atau villa untuk outing kantor menginap? Bandingkan suasana, kamar, ruang meeting, makan, dan biaya, plus cara cepat memutuskan untuk tim Anda.",
+    category: "Tanya Jawab",
+    tldr: [
+      "Pilih villa kalau tujuan outing kantor adalah keakraban dan seluruh peserta muat di satu lokasi.",
+      "Pilih hotel kalau agendanya banyak sesi kerja, pesertanya besar, atau panitia ingin urusan teknis lebih sederhana.",
+      "Bandingkan total biaya, bukan harga kamar: villa sering belum termasuk makan, perlengkapan acara, dan kebersihan tambahan.",
+      "Resort atau beberapa villa yang berdekatan bisa jadi jalan tengah."
+    ],
+    heroImage: IMAGES.packageExecutiveOffsite,
+    publishDate: "2027-01-05",
+    readTimeMin: 3,
+    author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
+    sections: [
+      {
+        "heading": "Jawaban singkat",
+        "paragraphs": [
+          "Hotel atau villa untuk outing kantor? Kalau yang dicari suasana akrab dan obrolan sampai malam, villa biasanya menang. Kalau agendanya padat sesi kerja, pesertanya banyak, atau panitianya sedikit, hotel lebih aman. Dua-duanya bisa seru, asal cocok dengan tujuan acaranya."
+        ]
+      },
+      {
+        "heading": "Kapan villa lebih pas",
+        "paragraphs": [],
+        "bullets": [
+          "Semua peserta muat di satu villa atau beberapa villa yang berdekatan.",
+          "Agenda utamanya bonding: barbeku, api unggun, games santai, atau masak bareng.",
+          "Tim ingin tempat privat tanpa bercampur dengan tamu lain.",
+          "Peserta tidak keberatan berbagi kamar dan kamar mandi.",
+          "Ada panitia atau vendor yang siap mengurus makan dan perlengkapan, karena villa tidak selalu punya staf lengkap."
+        ]
+      },
+      {
+        "heading": "Kapan hotel lebih pas",
+        "paragraphs": [],
+        "bullets": [
+          "Ada presentasi atau workshop yang butuh ruang meeting, layar, dan sound system.",
+          "Rombongan besar dan pembagian kamarnya harus seragam.",
+          "Sebagian peserta butuh lift, kamar mandi pribadi, atau akses yang lebih mudah.",
+          "Panitia ingin sarapan, kebersihan, dan resepsionis sudah ada yang mengurus."
+        ]
+      },
+      {
+        "heading": "Jangan tertipu harga per malam",
+        "paragraphs": [
+          "Harga villa per orang bisa terlihat lebih murah karena dibagi banyak kepala. Tapi hitung juga katering, sewa kursi dan sound system, extra bed, serta deposit kerusakan. Di hotel, sarapan dan fasilitas dasar biasanya sudah menyatu, tapi sewa ballroom atau jam tambahan bisa dihitung terpisah. Tanyakan juga jumlah kamar minimum yang harus dipesan.",
+          "Minta dua penawaran dengan jumlah peserta dan rundown yang sama. Baru setelah itu perbandingannya adil."
+        ]
+      },
+      {
+        "heading": "Putuskan dengan lima pertanyaan",
+        "paragraphs": [],
+        "numbered": [
+          "Berapa peserta yang benar-benar menginap?",
+          "Lebih banyak sesi kerja atau waktu santai?",
+          "Apakah ada acara malam dengan musik? Cek aturan suaranya.",
+          "Siapa yang mengurus makan, kunci kamar, dan kebersihan?",
+          "Kalau hujan, di mana semua orang bisa berkumpul?"
+        ]
+      },
+      {
+        "heading": "Masih di tengah-tengah?",
+        "paragraphs": [
+          "Coba lihat resort dengan ruang meeting, atau tidur di hotel lalu makan malam di venue yang suasananya lebih santai. Anda dapat kamar yang rapi tanpa kehilangan momen kumpulnya.",
+          "Kalau mau dibantu membandingkan, kirim jumlah peserta dan gambaran agendanya. Kami siapkan opsi venue lengkap dengan rincian biayanya di proposal 24 jam."
+        ]
+      }
+    ],
+    internalLinks: [
+      {
+        "href": "/villa-gathering-bandung",
+        "label": "Villa Gathering Bandung",
+        "description": "Pilihan villa privat untuk acara kantor menginap."
+      },
+      {
+        "href": "/venue-gathering-bandung",
+        "label": "Venue Gathering Bandung",
+        "description": "Bandingkan tipe venue untuk berbagai ukuran tim."
+      }
+    ],
+    relatedSlugs: ["checklist-villa-gathering-kantor", "pembagian-kamar-outing-kantor", "glamping-corporate-kapan-cocok"],
+  },
+
+  "survei-setelah-outing-kantor": {
+    slug: "survei-setelah-outing-kantor",
+    title: "Survei Setelah Outing Kantor: Apa yang Perlu Ditanyakan?",
+    excerpt: "Outing sudah selesai, fotonya sudah dibagikan. Sekarang, acaranya berhasil atau tidak? Ini contoh pertanyaan survei singkat yang jawabannya bisa langsung dipakai untuk acara berikutnya.",
+    metaDescription: "Contoh survei setelah outing kantor: 8 pertanyaan siap salin, kapan mengirimnya, cara membuat karyawan mau mengisi, dan cara memakai hasilnya.",
+    category: "Tanya Jawab",
+    tldr: [
+      "Survei setelah outing kantor cukup 6–8 pertanyaan dan bisa selesai dalam beberapa menit.",
+      "Kirim satu atau dua hari kerja setelah acara, saat ingatan peserta masih segar.",
+      "Tanyakan apakah tujuan acaranya tercapai, bukan hanya apakah makanannya enak.",
+      "Bagikan ringkasan hasilnya dan sebutkan satu atau dua hal yang akan diubah."
+    ],
+    heroImage: IMAGES.groupShot1,
+    publishDate: "2027-01-06",
+    readTimeMin: 3,
+    author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
+    sections: [
+      {
+        "heading": "Jawaban singkat",
+        "paragraphs": [
+          "Survei setelah outing kantor sebaiknya menjawab tiga hal: apakah tujuan acara tercapai, bagian mana yang paling terasa manfaatnya, dan apa yang harus diperbaiki. Cukup 6–8 pertanyaan. Lebih dari itu, orang mulai mengisi asal selesai. Susun pertanyaannya sebelum acara, supaya cocok dengan tujuan yang sudah disepakati."
+        ]
+      },
+      {
+        "heading": "Contoh pertanyaan siap salin",
+        "paragraphs": [
+          "Pakai skala 1–5 untuk pertanyaan 1 sampai 5, dan isian bebas untuk sisanya:"
+        ],
+        "numbered": [
+          "Secara keseluruhan, seberapa puas Anda dengan outing ini?",
+          "Setelah acara, apakah Anda lebih mengenal rekan dari tim lain?",
+          "Apakah aktivitasnya nyaman diikuti oleh Anda?",
+          "Bagaimana rundown-nya? (1 = terlalu longgar, 3 = pas, 5 = terlalu padat)",
+          "Seberapa puas Anda dengan makanan, transportasi, dan tempatnya?",
+          "Momen apa yang paling Anda ingat?",
+          "Satu hal apa yang harus diperbaiki?",
+          "Untuk acara berikutnya, Anda lebih suka format seperti apa?"
+        ]
+      },
+      {
+        "heading": "Kapan dan bagaimana mengirimnya?",
+        "paragraphs": [],
+        "bullets": [
+          "Kirim satu atau dua hari kerja setelah acara, bareng link album foto.",
+          "Buat anonim, dan sampaikan itu di kalimat pembuka.",
+          "Beri batas waktu yang jelas, misalnya sampai Jumat sore.",
+          "Pastikan bisa diisi dari ponsel.",
+          "Ingatkan sekali saja. Terlalu sering malah bikin malas."
+        ]
+      },
+      {
+        "heading": "Cara membaca hasilnya",
+        "paragraphs": [
+          "Jangan berhenti di nilai rata-rata. Lihat apakah ada kelompok yang pengalamannya berbeda, misalnya karyawan baru atau tim dari cabang lain. Kalau pesertanya sedikit, hindari pertanyaan identitas yang terlalu detail supaya jawabannya tetap anonim.",
+          "Baca juga isian bebasnya. Satu keluhan bisa jadi selera pribadi, tapi keluhan yang muncul berulang adalah catatan untuk panitia berikutnya. Kelompokkan komentar ke beberapa tema, misalnya makanan, jadwal, dan aktivitas, lalu pilih dua yang paling sering muncul untuk ditindaklanjuti."
+        ]
+      },
+      {
+        "heading": "Setelah itu, tutup lingkarannya",
+        "paragraphs": [
+          "Bagikan ringkasan singkat ke karyawan: apa yang disukai, apa yang kurang, dan apa yang akan diubah. Orang lebih mau mengisi survei berikutnya kalau tahu jawabannya dibaca. Ringkasan yang sama bisa dilampirkan saat mengajukan budget tahun depan.",
+          "Sedang merencanakan acara berikutnya? Kirim catatan dari outing terakhir Anda, sekasar apa pun. Kami pakai itu sebagai bahan menyusun proposal dalam 24 jam."
+        ]
+      }
+    ],
+    internalLinks: [
+      {
+        "href": "/outing-kantor-bandung",
+        "label": "Outing Kantor Bandung",
+        "description": "Rancang outing berikutnya dari masukan peserta."
+      },
+      {
+        "href": "/team-building-bandung",
+        "label": "Team Building Bandung",
+        "description": "Program dengan tujuan yang jelas sejak awal, jadi lebih mudah dievaluasi."
+      }
+    ],
+    relatedSlugs: ["karyawan-tidak-mau-ikut-outing-kantor", "justify-outing-budget-to-finance", "panitia-internal-outing-kantor"],
+  },
+
+  "buka-puasa-bersama-kantor": {
+    slug: "buka-puasa-bersama-kantor",
+    title: "Buka Puasa Bersama Kantor: Konsep, Rundown & Checklist",
+    excerpt: "Bukber kantor sering berakhir jadi antre makan lalu pulang. Dengan persiapan yang pas, satu sore di bulan Ramadan bisa jadi momen paling hangat tahun ini. Ini konsep, rundown, dan checklist-nya.",
+    metaDescription: "Panduan buka puasa bersama kantor: pilihan konsep, contoh rundown dari sore sampai Tarawih, checklist venue dan menu, plus tips supaya semua nyaman ikut.",
+    category: "Planning Guide",
+    tldr: [
+      "Buka puasa bersama kantor yang berhasil punya dua kunci: takjil siap sebelum azan dan waktu Maghrib yang tidak terburu-buru.",
+      "Pilih konsep dari tujuannya: makan bersama, berbagi dengan warga sekitar, atau gathering sore dengan aktivitas ringan.",
+      "Pilih tanggal di minggu kedua atau ketiga Ramadan, dan hindari hari-hari terakhir saat karyawan mulai mudik.",
+      "Tempat sholat, alur antrean makanan, dan jam pulang lebih menentukan suasana daripada dekorasi."
+    ],
+    heroImage: IMAGES.caseStudyLarge,
+    publishDate: "2027-01-07",
+    readTimeMin: 6,
+    author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
+    sections: [
+      {
+        "paragraphs": [
+          "Buka puasa bersama kantor kelihatannya acara paling gampang: pesan tempat, kumpul, makan, selesai. Kenyataannya, waktunya sangat ketat. Semua orang butuh makan di menit yang sama, sholat di waktu yang sama, lalu pulang di jam yang sama. Sedikit saja meleset, yang diingat orang adalah antreannya.",
+          "Ramadan 2027 datang cepat. Muhammadiyah menetapkan awal puasa pada 8 Februari, sedangkan penetapan pemerintah menunggu sidang isbat. Kalau ingin tempat yang enak untuk tim Anda, sekarang waktu yang pas untuk mulai menyusun rencananya."
+        ]
+      },
+      {
+        "heading": "Pilih konsep dari tujuannya",
+        "paragraphs": [
+          "Sebelum mencari restoran, tentukan dulu apa yang ingin dirasakan tim. Empat konsep ini bisa jadi titik awal:"
+        ],
+        "bullets": [
+          "Makan bersama di kantor: paling hemat waktu perjalanan dan cocok untuk tim yang pulangnya ke arah berbeda-beda. Pesan katering, tata ulang ruangan, dan siapkan area sholat.",
+          "Buka bersama di restoran atau hotel: panitia lebih ringan karena makanan dan tempat sudah diurus. Pastikan Anda dapat area sendiri, bukan meja yang terpencar.",
+          "Gathering sore di venue: mulai dengan sesi ringan, lanjut buka bersama. Pas untuk tim yang jarang bertemu atau sekalian ingin membahas hal penting.",
+          "Buka bersama sambil berbagi: ajak karyawan menyiapkan paket takjil atau berbagi dengan panti dan warga sekitar. Koordinasikan kebutuhan mereka lebih dulu, dan jangan jadikan penerima sebagai bahan konten."
+        ]
+      },
+      {
+        "heading": "Tentukan tanggal: jangan terlalu awal atau terlalu akhir",
+        "paragraphs": [
+          "Minggu pertama puasa biasanya dipakai orang untuk menyesuaikan ritme dan berbuka bersama keluarga. Minggu terakhir sudah masuk masa ibadah yang lebih intens dan persiapan mudik. Jadi, minggu kedua dan ketiga umumnya paling nyaman.",
+          "Pilih hari kerja supaya akhir pekan karyawan tidak terpakai. Kalau besoknya hari kerja juga, jaga jam pulangnya. Jangan lupa, orang masih harus bangun untuk sahur. Cek juga kalender divisi, karena Februari dan Maret bisa bertepatan dengan masa laporan tahunan di sebagian kantor."
+        ]
+      },
+      {
+        "heading": "Contoh rundown buka puasa bersama kantor",
+        "paragraphs": [
+          "Karena waktu Maghrib bergeser sedikit setiap hari, susun rundown dengan patokan azan, bukan jam tetap. Cocokkan dengan jadwal sholat resmi untuk kota dan tanggal acara Anda."
+        ],
+        "numbered": [
+          "120 menit sebelum azan: panitia mengecek ruangan, sound system, area wudhu, dan jumlah porsi.",
+          "90 menit sebelum azan: peserta mulai datang, registrasi, dan duduk santai.",
+          "60 menit sebelum azan: sambutan singkat, lalu games ringan atau sesi berbagi cerita. Semuanya sambil duduk.",
+          "20 menit sebelum azan: tausiyah singkat atau doa bersama.",
+          "10 menit sebelum azan: takjil dan air minum sudah ada di setiap meja.",
+          "Azan Maghrib: berbuka dengan takjil, lalu sholat Maghrib berjemaah, bergantian kalau tempatnya terbatas.",
+          "30 menit setelah azan: makan malam dan ngobrol bebas.",
+          "Menjelang Isya: penutup, foto bersama, lalu pulang atau lanjut Tarawih bagi yang ingin."
+        ],
+        "callout": {
+          "label": "Aturan emas",
+          "text": "Jangan ada sambutan setelah azan Maghrib. Kalau acara molor, potong games atau sambutannya, bukan waktu berbuka dan sholat."
+        }
+      },
+      {
+        "heading": "Aktivitas yang tidak menguras tenaga",
+        "paragraphs": [
+          "Sore hari di bulan puasa bukan waktunya estafet. Pilih kegiatan yang bisa diikuti sambil duduk dan tidak butuh banyak bicara keras."
+        ],
+        "bullets": [
+          "Tebak foto masa kecil rekan kerja.",
+          "Kuis ringan tentang cerita di balik perusahaan atau tim.",
+          "Kartu terima kasih: setiap orang menulis satu pesan untuk rekan dari divisi lain.",
+          "Merangkai bingkisan bersama untuk dibagikan setelah acara."
+        ]
+      },
+      {
+        "heading": "Checklist venue dan makanan",
+        "paragraphs": [
+          "Di jam berbuka, dapur dan pelayan bekerja di bawah tekanan yang sama untuk semua tamu. Tanyakan hal-hal ini sebelum membayar DP:"
+        ],
+        "bullets": [
+          "Apakah area kita terpisah dari tamu lain, dan sampai jam berapa bisa dipakai?",
+          "Berapa orang yang muat di tempat sholat, dan berapa keran wudhu yang tersedia?",
+          "Apakah takjil diantar ke meja, atau peserta harus antre?",
+          "Untuk prasmanan, ada berapa jalur makanan untuk jumlah peserta kita?",
+          "Apakah bahan dan dapurnya jelas halal?",
+          "Bagaimana menu untuk peserta dengan alergi atau pantangan makanan?",
+          "Berapa kapasitas parkir, dan bagaimana kondisi lalu lintas menjelang berbuka?"
+        ]
+      },
+      {
+        "heading": "Supaya semua orang nyaman ikut",
+        "paragraphs": [
+          "Undang seluruh tim, termasuk rekan yang tidak berpuasa, dan jelaskan alur acaranya di undangan. Tidak perlu menanyakan alasan seseorang tidak berpuasa. Untuk yang tidak bisa hadir karena urusan keluarga atau jarak rumah, jangan sampai ketidakhadirannya jadi bahan omongan.",
+          "Pikirkan juga jalan pulangnya. Acara yang selesai sebelum terlalu larut, dekat transportasi umum, atau dilengkapi kendaraan bersama akan lebih mudah diikuti banyak orang.",
+          "Terakhir, sampaikan sejak awal bahwa acara ini sukarela. Bukber yang dihadiri karena ingin ikut selalu terasa lebih hangat daripada bukber yang dihadiri karena absennya dicatat."
+        ]
+      },
+      {
+        "heading": "Timeline persiapan",
+        "paragraphs": [],
+        "numbered": [
+          "4–5 minggu sebelumnya: tentukan konsep, perkiraan peserta, dan dua opsi tanggal. Mulai hubungi venue.",
+          "3 minggu sebelumnya: kunci tempat dan menu, lalu kirim undangan.",
+          "1 minggu sebelumnya: tutup pendaftaran, pastikan jumlah porsi, dan cek ulang jadwal Maghrib.",
+          "H-1: kirim lokasi, jam kedatangan, dan info parkir ke peserta.",
+          "Hari H: satu orang khusus memegang waktu, satu orang khusus memegang makanan."
+        ]
+      },
+      {
+        "heading": "Bukber atau halal bihalal?",
+        "paragraphs": [
+          "Kalau waktunya terlalu mepet, tidak apa-apa memilih halal bihalal setelah Lebaran. Persiapannya lebih longgar, acaranya bisa siang hari, dan aktivitasnya lebih bebas. Buka bersama lebih pas kalau Anda ingin suasana yang tenang dan akrab di tengah ritme kerja.",
+          "Mau bikin buka puasa bersama kantor di Bandung? Kirim jumlah peserta, dua opsi tanggal, dan konsep yang Anda bayangkan. Kami bantu cari tempat, menyusun rundown, dan mengirim proposalnya dalam 24 jam."
+        ]
+      }
+    ],
+    internalLinks: [
+      {
+        "href": "/corporate-gathering-bandung",
+        "label": "Corporate Gathering Bandung",
+        "description": "Gathering sore yang ditutup dengan buka bersama."
+      },
+      {
+        "href": "/venue-gathering-bandung",
+        "label": "Venue Gathering Bandung",
+        "description": "Cari tempat yang cukup untuk makan dan sholat bersama."
+      },
+      {
+        "href": "/employee-gathering-bandung",
+        "label": "Employee Gathering Bandung",
+        "description": "Opsi acara karyawan setelah Lebaran, termasuk halal bihalal."
+      }
+    ],
+    relatedSlugs: ["outing-kantor-ramah-muslim", "menu-outing-kantor-vegetarian-alergi", "games-team-building-indoor"],
+  },
+
+  "data-minta-penawaran-outing-kantor": {
+    slug: "data-minta-penawaran-outing-kantor",
+    title: "Minta Penawaran Outing Kantor, Siapkan Data Apa Saja?",
+    seoTitle: "Minta Penawaran Outing Kantor: Data yang Disiapkan",
+    excerpt: "Chat 'minta pricelist outing dong' biasanya dibalas dengan banyak pertanyaan balik. Dengan tujuh data ini, penawaran yang Anda terima lebih cepat, lebih akurat, dan mudah dibandingkan.",
+    metaDescription: "Mau minta penawaran outing kantor? Siapkan 7 data ini supaya harga dari vendor akurat dan mudah dibandingkan, lengkap dengan contoh pesan siap kirim.",
+    category: "Tanya Jawab",
+    tldr: [
+      "Minimal siapkan tujuan acara, jumlah peserta, tanggal, durasi, dan kisaran budget sebelum minta penawaran outing kantor.",
+      "Data yang belum pasti boleh ditulis sebagai kisaran, asal diberi keterangan.",
+      "Menyebut budget membantu vendor mengusulkan format yang masuk akal sejak awal.",
+      "Kirim brief yang sama ke semua vendor supaya penawarannya bisa dibandingkan."
+    ],
+    heroImage: IMAGES.packageGlamping,
+    publishDate: "2027-01-08",
+    readTimeMin: 3,
+    author: { name: "Senior Planning Team", role: "TourBandung Corporate", initials: "TC" },
+    sections: [
+      {
+        "heading": "Jawaban singkat",
+        "paragraphs": [
+          "Sebelum minta penawaran outing kantor, siapkan tujuan, jumlah peserta, tanggal, durasi, kota keberangkatan, kisaran budget, dan kebutuhan khusus. Tidak harus sempurna. Perkiraan yang jujur jauh lebih berguna daripada menunggu semua data final."
+        ]
+      },
+      {
+        "heading": "Tujuh data yang perlu disiapkan",
+        "paragraphs": [],
+        "numbered": [
+          "Tujuan: apresiasi, bonding, kick-off, atau gabungan rapat dan rekreasi.",
+          "Jumlah peserta: tulis kisarannya, misalnya 60–70 orang.",
+          "Tanggal: dua opsi lebih baik daripada satu.",
+          "Durasi: satu hari atau menginap.",
+          "Kota keberangkatan, dan apakah transportasi perlu dihitung.",
+          "Kisaran budget per orang atau total, termasuk atau belum termasuk PPN.",
+          "Kebutuhan khusus: makanan, ibadah, peserta lansia, ruang rapat, atau acara malam."
+        ]
+      },
+      {
+        "heading": "Perlu menyebut budget?",
+        "paragraphs": [
+          "Sebaiknya iya. Banyak HR khawatir harganya akan dipaskan ke angka itu. Cara mengatasinya sederhana: minta rincian per item, lalu bandingkan isinya. Tanpa kisaran budget, Anda bisa menerima usulan yang bagus tapi jauh di luar kemampuan. Akhirnya semua pihak harus mengulang dari awal.",
+          "Belum punya angka? Lihat dulu halaman harga kami sebagai patokan awal."
+        ]
+      },
+      {
+        "heading": "Contoh pesan siap kirim",
+        "paragraphs": [
+          "Salin, lalu sesuaikan dengan kebutuhan Anda:"
+        ],
+        "callout": {
+          "label": "Contoh brief",
+          "text": "Halo, kami berencana outing kantor ke Bandung untuk sekitar 60–70 orang dari Jakarta. Opsi tanggal 23–24 atau 30 April–1 Mei 2027, 2 hari 1 malam. Tujuannya mengakrabkan tim setelah penggabungan dua divisi. Budget sekitar Rp 3 juta per orang, belum termasuk PPN. Ada tiga peserta vegetarian, dan kami butuh ruang rapat setengah hari. Mohon penawaran dengan rincian per item. Terima kasih."
+        }
+      },
+      {
+        "heading": "Supaya penawaran mudah dibandingkan",
+        "paragraphs": [],
+        "bullets": [
+          "Kirim brief yang sama persis ke semua vendor.",
+          "Minta daftar yang termasuk dan yang tidak termasuk.",
+          "Tanyakan masa berlaku harga dan sampai kapan tanggalnya bisa ditahan.",
+          "Sebutkan kapan keputusan akan diambil dan siapa yang menyetujui.",
+          "Kalau ada data yang berubah, kabari semua vendor di hari yang sama supaya hitungannya tetap setara."
+        ]
+      },
+      {
+        "paragraphs": [
+          "Sudah punya lima dari tujuh data di atas? Itu cukup untuk mulai. Kirim ke kami lewat form atau WhatsApp, dan proposal lengkap dengan rincian biayanya kami siapkan dalam 24 jam."
+        ]
+      }
+    ],
+    internalLinks: [
+      {
+        "href": "/proposal/request",
+        "label": "Request Proposal",
+        "description": "Isi brief singkat dan terima proposal dalam 24 jam."
+      },
+      {
+        "href": "/pricing",
+        "label": "Pricing Transparan",
+        "description": "Patokan harga per tier sebelum menentukan budget."
+      },
+      {
+        "href": "/outing-kantor-bandung",
+        "label": "Outing Kantor Bandung",
+        "description": "Lihat pilihan format outing satu hari dan menginap."
+      }
+    ],
+    relatedSlugs: ["yang-termasuk-paket-outing-kantor", "cara-memilih-vendor-corporate-event-bandung", "berapa-dp-outing-kantor"],
+  },
+
   "annual-kick-off-meeting-januari": {
     slug: "annual-kick-off-meeting-januari",
     title: "Annual Kick-off Meeting Januari: Format, Rundown & Persiapan",
