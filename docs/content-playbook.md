@@ -66,6 +66,14 @@ Urutan disesuaikan musim: akhir tahun, musim hujan, dan kick-off Januari.
 
 **Topik yang dilarang (sudah ada, risiko kanibalisasi):** biaya team building, rundown 1 hari, checklist vendor EO, gathering vs outing, Lembang vs Ciwidey, MICE vs outing, incentive trip, executive offsite, ROI event, timeline 12 minggu.
 
+### Kalender 2027 (mulai W1)
+
+Kalender 8 minggu di atas sudah habis. Topik W1 dipilih Claude sesuai musim (awal tahun & jelang Ramadan). Baris berikutnya menunggu masukan CEO atau hasil review "Converting pages".
+
+| Minggu | Artikel utama #1 (Senin) | Artikel utama #2 (Kamis) | Money page yang didukung |
+|---|---|---|---|
+| W1 · 4–9 Jan | ✅ Kalender Event Kantor 2027 (tayang 4 Jan) | ✅ Buka Puasa Bersama Kantor (tayang 7 Jan) | corporate-event, employee-gathering, corporate-gathering, venue-gathering |
+
 ### Checklist kualitas per artikel
 
 - [ ] Panjang sesuai slot (artikel utama 800–1.200 · tanya jawab 300–500 · cerita event 500–700 kata), ada TL;DR, minimal 1 list langkah/checklist
